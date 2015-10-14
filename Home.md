@@ -10,6 +10,7 @@ In order to achieve the aim, there has been defined following mission assumption
 
 ### Document purpose
 This document was created to discuss the construction of the satellite and the environment in which it will works. Based on the assumptions of the project, design and construction, there will be defined the requirements for satellite control system.
+TODO: Add text about defining coding standards, testing etc.
 
 ### Document organization
  TODO !!!!!
