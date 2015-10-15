@@ -9,7 +9,7 @@ In order to achieve the aim, there has been defined following mission assumption
 * < Past here more information >
 
 ### Document purpose
-This document was created to discuss the construction of the satellite and the environment in which it will works. Based on the assumptions of the project, design and construction, there will be defined the requirements for satellite control system.
+This document was created to assist in the supervision of software development.  discuss construction of the satellite and environment in which it will works. These informations should help to get familiar with space environment, people that want to get involved in. There are defined the requirements for satellite control system that are based on the assumptions of the project, design and construction. 
 TODO: Add text about defining coding standards, testing etc.
 
 ### Document organization
