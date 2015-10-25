@@ -12,6 +12,7 @@ In order to achieve the aim, there has been defined following mission assumption
 This document was created to assist in the supervision of software development and to gather all the necessary information to develop and complete the project. Document provides specification for the construction of satellite and environment in which it will works. These informations should help to get familiar with space environment, people that want to get involved in. There are defined requirements for the satellite control system, testing and coding standards.
 
 ### Document organization
-In general, the document consists of four parts.
+In general, the document consists of four parts. The first part describes fundamentally the construction of the satellite and its subsystems and space environment. The second part describes the requirements for the process of creating, testing and documenting software. It describes a workflow of team members and determines the technology used. The third part contains a detailed description of the on-board computer and its relationship with subsystems. The content in this section is also functional and interface specifications.
+The fourth section sets out the plan for software testing. Functional and structural tests of classes, libraries, subsystem and coupled with each other subsystems.
 ## Related documents
 You can find project documentation at http://pw-sat.pl/dokumentacja/
