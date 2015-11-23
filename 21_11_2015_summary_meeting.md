@@ -7,7 +7,7 @@
 * Functional design/mind-storming
 
 # Management tools
-We decided we will try with stack:
+We decided to try with stack:
 * Github - for the time being we add all contributors, if we decide on licensing it will probably be opened
 * Trello - to manage tasks
 * Wiki - documentation stored on Github Wiki
