@@ -1,10 +1,10 @@
 # Agenda
-* introduction
-* FreeRTOS - bacics
-* discussion on tool chain/licensing/task management/wiki/process
-* discussion on development process
-* discussion on testing environment and process
-* functional design/mindstorming
+* Introduction
+* FreeRTOS - basics
+* Discussion on tool chain/licensing/task management/wiki/process
+* Discussion on development process
+* Discussion on testing environment and process
+* Functional design/mind-storming
 
 # Management tools
 We decided we will try with stack:
@@ -34,10 +34,29 @@ Here is the list of proposed tools, some of them require our investigation
 ## Testing
 * unit tests - gtest + gmock
 -  x86 - QEMU (FreeRTOS emulator)
-* functional/API test - Python (todo`s - link to design here)
+* functional/API test - Python
 
-# Functional design
+# Integration test design
+Roles
+* simulation of OBC - **real devices testing in OBC integration**
+* simulation of devices (mocking devices) - **testing of OBC logic**
+
+Based on stack: Python, FT2232 (UART/SPI/JTAG/I2C)
+
+![API_DESIGN](../img/api_testing_design.jpg)
+![API_DESIGN_IDEA](../img/api_testing_idea.jpg)
+
+# Functional design overview
+![Design1](../img/obc_functional.jpg)
+![Design3](../img/obc_functional3.jpg)
 
 
+# Other notes
+![Design1](../img/abstract_method.jpg)
+![Design3](../img/calendar_use_case.jpg)
+![API_DESIGN](../img/global_data.jpg)
+![API_DESIGN](../img/pwr_use_case.jpg)
 
-
+# Tasks list
+![Tasks1](../img/tasking.jpg)
+![Tasks2](../img/tasking2.jpg)
