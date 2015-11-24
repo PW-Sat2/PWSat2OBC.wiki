@@ -44,19 +44,19 @@ Roles
 Based on stack: Python, FT2232 (UART/SPI/JTAG/I2C)
 
 ![API_DESIGN](https://github.com/PW-Sat2/PWSat2OBC/wiki/img/api_testing_design.jpg)
-![API_DESIGN_IDEA](../img/api_testing_idea.jpg)
+![API_DESIGN_IDEA](https://github.com/PW-Sat2/PWSat2OBC/wiki/img/api_testing_idea.jpg)
 
 # Functional design overview
-![Design1](../img/obc_functional.jpg)
-![Design3](../img/obc_functional3.jpg)
+![Design1](https://github.com/PW-Sat2/PWSat2OBC/wiki/img/obc_functional.jpg)
+![Design3](https://github.com/PW-Sat2/PWSat2OBC/wiki/img/obc_functional3.jpg)
 
 
 # Other notes
-![Design1](../img/abstract_method.jpg)
-![Design3](../img/calendar_use_case.jpg)
-![API_DESIGN](../img/global_data.jpg)
-![API_DESIGN](../img/pwr_use_case.jpg)
+![Design1](https://github.com/PW-Sat2/PWSat2OBC/wiki/img/abstract_method.jpg)
+![Design3](https://github.com/PW-Sat2/PWSat2OBC/wiki/img/calendar_use_case.jpg)
+![API_DESIGN](https://github.com/PW-Sat2/PWSat2OBC/wiki/img/global_data.jpg)
+![API_DESIGN](https://github.com/PW-Sat2/PWSat2OBC/wiki/img/pwr_use_case.jpg)
 
 # Tasks list
-![Tasks1](../img/tasking.jpg)
-![Tasks2](../img/tasking2.jpg)
+![Tasks1](https://github.com/PW-Sat2/PWSat2OBC/wiki/img/tasking.jpg)
+![Tasks2](https://github.com/PW-Sat2/PWSat2OBC/wiki/img/tasking2.jpg)
