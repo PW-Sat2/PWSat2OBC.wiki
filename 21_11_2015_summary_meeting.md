@@ -43,7 +43,7 @@ Roles
 
 Based on stack: Python, FT2232 (UART/SPI/JTAG/I2C)
 
-![API_DESIGN](../img/api_testing_design.jpg)
+![API_DESIGN](https://github.com/PW-Sat2/PWSat2OBC/wiki/img/api_testing_design.jpg)
 ![API_DESIGN_IDEA](../img/api_testing_idea.jpg)
 
 # Functional design overview
