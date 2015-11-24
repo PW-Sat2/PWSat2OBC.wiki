@@ -1,6 +1,6 @@
 # Agenda
-* Introduction
-* FreeRTOS - basics
+* Introduction [to OBC](https://github.com/PW-Sat2/PWSat2OBC/wiki/presentation/PWSat2OBCPresentation.pdf)
+* FreeRTOS - basics ([Link to short presentation](https://github.com/PW-Sat2/PWSat2OBC/wiki/presentation/FreeRTOS.pptx))
 * Discussion on tool chain/licensing/task management/wiki/process
 * Discussion on development process
 * Discussion on testing environment and process
