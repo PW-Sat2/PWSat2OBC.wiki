@@ -19,3 +19,7 @@
 # Reference SunS documentation
 * [SSBV SunS datasheet](http://www.ssbv.com/resources/Datasheets/SSBV_CubeSat_Sun_Sensor_Datasheet_1h-.pdf)
 * [SSBV SunS page](http://www.ssbv.com/ProductDatasheets/page39/page29/index.html)
+
+
+# Test - EPS documentation
+* [EPS PDR](https://github.com/PW-Sat2/Documentation/raw/master/PW-Sat2_EPS_PDR.pdf)
