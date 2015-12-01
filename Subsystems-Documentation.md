@@ -13,9 +13,9 @@
 * [ISIS UHF downlink / VHF uplink Full Duplex Transceiver page](http://www.cubesatshop.com/index.php?page=shop.product_details&flypage=flypage.tpl&product_id=11&category_id=5&option=com_virtuemart&Itemid=67)
 
 # EPS module:
-* [PW-Sat2, EPS, Phase A, PRR-PL](https://github.com/PW-Sat2/Documentation/raw/master/eps/pwsat2_a_eps_prr-pl_2014-04.pdf)
-* [PW-Sat2, EPS, Phase A, PRR-EN](https://github.com/PW-Sat2/Documentation/raw/master/eps/pwsat2_a_eps_prr-en_2014-05.pdf)
-* [PW-Sat2, EPS, Phase B, PDR](https://github.com/PW-Sat2/Documentation/raw/master/eps/pwsat2_b_eps_pdr_2015-08.pdf)
+* [PW-Sat2, EPS, Phase A, PRR-PL](https://github.com/PW-Sat2/Documentation/raw/master/eps/pwsat2_a_eps_prr-pl_2014-04.pdf) - PW-SAT2 documentation, Phase A of the project, Electrical Power System, Preliminary Requirements Review - polish version, April 2014.
+* [PW-Sat2, EPS, Phase A, PRR-EN](https://github.com/PW-Sat2/Documentation/raw/master/eps/pwsat2_a_eps_prr-en_2014-05.pdf) - PW-SAT2 documentation, Phase A of the project, Electrical Power System, Preliminary Requirements Review - english version, May 2014.
+* [PW-Sat2, EPS, Phase B, PDR](https://github.com/PW-Sat2/Documentation/raw/master/eps/pwsat2_b_eps_pdr_2015-08.pdf) - PW-SAT2 documentation, Phase B of the project, Electrical Power System, Preliminary Design Review, August 2015.
 
 # OBC module
 * [CubeComputer datasheet](http://41.185.8.177/~cubespac/ClientDownloads/CubeComputer/CubeSpace_CubeComputer_Datasheet_1_0.pdf)
