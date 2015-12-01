@@ -1,26 +1,37 @@
-# ACC module
-* [NanoPower BP4 Batery Pack datasheet](http://gomspace.com/documents/gs-ds-bp4.pdf)
-* [NanoPower BP4 Batery Pack page](http://gomspace.com/index.php?p=products-bp4)
+# ADCS subsystem
 
-# ADCS module
+External links:
 * [ISIS Magnetorquer Board page](http://www.cubesatshop.com/index.php?page=shop.product_details&flypage=flypage.tpl&product_id=102&category_id=7&option=com_virtuemart&Itemid=69)
 
-# Antenna module
-* [Deployable Antenna System Datasheet](http://www.isispace.nl/brochures/ISIS_AntS_Brochure_v.7.11.pdf)
+# Antenna subsystem
+
+External links:
 * [Deployable Antenna System page](http://www.cubesatshop.com/index.php?page=shop.product_details&flypage=flypage.tpl&product_id=66&category_id=6&option=com_virtuemart&Itemid=70)
 
-# COMM module
+# COMM subsystem
+
+External links:
 * [ISIS UHF downlink / VHF uplink Full Duplex Transceiver page](http://www.cubesatshop.com/index.php?page=shop.product_details&flypage=flypage.tpl&product_id=11&category_id=5&option=com_virtuemart&Itemid=67)
 
-# EPS module:
+# EPS subsystem
+PW-Sat2 project documentation of the subsystem:
 * [pwsat2_a_eps_prr-pl_2014-04.pdf](https://github.com/PW-Sat2/Documentation/raw/master/eps/pwsat2_a_eps_prr-pl_2014-04.pdf) - PW-SAT2 documentation, Phase A of the project, Electrical Power System, Preliminary Requirements Review - polish version, April 2014.
 * [pwsat2_a_eps_prr-en_2014-05.pdf](https://github.com/PW-Sat2/Documentation/raw/master/eps/pwsat2_a_eps_prr-en_2014-05.pdf) - PW-SAT2 documentation, Phase A of the project, Electrical Power System, Preliminary Requirements Review - english version, May 2014.
 * [pwsat2_b_eps_pdr_2015-08.pdf](https://github.com/PW-Sat2/Documentation/raw/master/eps/pwsat2_b_eps_pdr_2015-08.pdf) - PW-SAT2 documentation, Phase B of the project, Electrical Power System, Preliminary Design Review, August 2015.
 
-# OBC module
-* [CubeComputer datasheet](http://41.185.8.177/~cubespac/ClientDownloads/CubeComputer/CubeSpace_CubeComputer_Datasheet_1_0.pdf)
+The ACC module is a part of the EPS subsystem. Documentation of the ACC module is shown below:
+
+External links:
+* [NanoPower BP4 Batery Pack page](http://gomspace.com/index.php?p=products-bp4)
+
+# OBC subsystem
+
+External links:
 * [CubeSpace CubeComputer page](http://www.cubespace.co.za/#!cubecomputer/cvgy)
+* [CubeComputer external files](http://41.185.8.177/~cubespac/ClientDownloads/CubeComputer/)
 
 # Reference SunS
+
+External links:
 * [SSBV, SunS, datasheet](http://www.ssbv.com/resources/Datasheets/SSBV_CubeSat_Sun_Sensor_Datasheet_1h-.pdf)
 * [SSBV, SunS, page](http://www.ssbv.com/ProductDatasheets/page39/page29/index.html)
