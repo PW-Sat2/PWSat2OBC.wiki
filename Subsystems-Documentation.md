@@ -42,7 +42,7 @@ ISIS COMM Documentation:
 * [TRXVU Optionsheet](https://github.com/PW-Sat2/Documentation/raw/master/comm/comm_optionsheet_isis_trxvu.pdf)
 
 External COMM links:
-* [ISIS UHF downlink / VHF uplink Full Duplex Transceiver page](http://www.cubesatshop.com/index.php?page=shop.product_details&flypage=flypage.tpl&product_id=11&category_id=5&option=com_virtuemart&Itemid=67)
+* [ISIS TRXVU page](http://www.cubesatshop.com/index.php?page=shop.product_details&flypage=flypage.tpl&product_id=11&category_id=5&option=com_virtuemart&Itemid=67)
 
 # EPS subsystem
 PW-Sat2 project documentation of the subsystem:
@@ -51,13 +51,21 @@ PW-Sat2 project documentation of the subsystem:
 * [pwsat2_b_eps_pdr_2015-08.pdf](https://github.com/PW-Sat2/Documentation/raw/master/eps/pwsat2_b_eps_pdr_2015-08.pdf) - PW-SAT2 documentation, Phase B of the project, Electrical Power System, Preliminary Design Review, August 2015.
 
 # OBC subsystem
+PW-Sat2 project documentation of the subsystem:
+* [pwsat2_a_obc_prr-en_2014-05.pdf](https://github.com/PW-Sat2/Documentation/raw/master/obc/pwsat2_a_obc_prr-en_2014-05.pdf) - PW-SAT2 documentation, Phase A of the project, Electrical Power System, Preliminary Requirements Review - english version, May 2014.
+* [pwsat2_a_obc_prr-pl_2014-04.pdf](https://github.com/PW-Sat2/Documentation/raw/master/obc/pwsat2_a_obc_prr-pl_2014-04.pdf) - PW-SAT2 documentation, Phase A of the project, On-Board Computer, Preliminary Requirements Review - polish version, April 2014.
+
+ESL OBC Documentation:
+* [CubeComputer Brochure](https://github.com/PW-Sat2/Documentation/raw/master/obc/obc_brochure_esl_cubecomputer.pdf)
+* [CubeComputer Datasheet](https://github.com/PW-Sat2/Documentation/raw/master/obc/obc_datasheet_esl_cubecomputer.pdf)
+* [CubeComputer Getting Started Guide](https://github.com/PW-Sat2/Documentation/raw/master/obc/obc_getting-started-guide_esl_cubecomputer.pdf)
+* [CubeComputer Optionsheet](https://github.com/PW-Sat2/Documentation/raw/master/obc/obc_optionsheet_esl_cubecomputer.pdf)
 
 External OBC links:
-* [CubeSpace CubeComputer page](http://www.cubespace.co.za/#!cubecomputer/cvgy)
-* [CubeComputer external files](http://41.185.8.177/~cubespac/ClientDownloads/CubeComputer/)
+* [ESL CubeComputer CubeComputer page](http://www.cubespace.co.za/#!cubecomputer/cvgy)
+* [ESL CubeComputer all necessary files](http://41.185.8.177/~cubespac/ClientDownloads/CubeComputer/)
 
 # Reference SunS
-
 External refSunS links:
 * [SSBV, SunS, datasheet](http://www.ssbv.com/resources/Datasheets/SSBV_CubeSat_Sun_Sensor_Datasheet_1h-.pdf)
 * [SSBV, SunS, page](http://www.ssbv.com/ProductDatasheets/page39/page29/index.html)
