@@ -32,6 +32,14 @@ External Antenna links:
 * [ISIS Deployable Antenna System page](http://www.cubesatshop.com/index.php?page=shop.product_details&flypage=flypage.tpl&product_id=66&category_id=6&option=com_virtuemart&Itemid=70)
 
 # COMM subsystem
+PW-Sat2 project documentation of the subsystem:
+* [pwsat2_a_comm_prr-en_2014-05.pdf](https://github.com/PW-Sat2/Documentation/raw/master/comm/pwsat2_a_comm_prr-en_2014-05.pdf) - PW-SAT2 documentation, Phase A of the project, Communication System, Preliminary Requirements Review - english version, May 2014.
+* [pwsat2_a_comm_prr-pl_2014-04.pdf](https://github.com/PW-Sat2/Documentation/raw/master/comm/pwsat2_a_comm_prr-pl_2014-04.pdf) - PW-SAT2 documentation, Phase A of the project, Communication System, Preliminary Requirements Review - polish version, April 2014.
+* [pwsat2_b_comm_pdr_2015-08.pdf](https://github.com/PW-Sat2/Documentation/raw/master/comm/pwsat2_b_comm_pdr_2015-08.pdf) - PW-SAT2 documentation, Phase B of the project, Communication System, Preliminary Design Review, August 2015.
+
+ISIS COMM Documentation:
+* [TRXVU Interface Control Document](https://github.com/PW-Sat2/Documentation/raw/master/comm/comm_icd_isis_trxvu.pdf)
+* [TRXVU Optionsheet](https://github.com/PW-Sat2/Documentation/raw/master/comm/comm_optionsheet_isis_trxvu.pdf)
 
 External COMM links:
 * [ISIS UHF downlink / VHF uplink Full Duplex Transceiver page](http://www.cubesatshop.com/index.php?page=shop.product_details&flypage=flypage.tpl&product_id=11&category_id=5&option=com_virtuemart&Itemid=67)
