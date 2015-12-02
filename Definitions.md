@@ -12,6 +12,8 @@ TODO: Add terms definitions
 
 **CONF** – Configuration Team
 
+**DT** - Deployment Team
+
 **EOL** – End Of Life
 
 **EPS** – Electrical Power System
