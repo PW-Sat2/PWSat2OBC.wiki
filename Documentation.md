@@ -40,6 +40,16 @@ An antenna module is a part of communication subsystem of the satellite. Documen
 External Antenna links:
 * [ISIS Deployable Antenna System page](http://www.cubesatshop.com/index.php?page=shop.product_details&flypage=flypage.tpl&product_id=66&category_id=6&option=com_virtuemart&Itemid=70)
 
+# CAM modules
+PW-Sat2 project documentation of the subsystem:
+* [pwsat2_a_cam_prr-en_2014-05.pdf](https://github.com/PW-Sat2/Documentation/raw/master/cam/pwsat2_a_cam_prr-en_2014-05.pdf) - PW-SAT2 documentation, Phase A of the project, Cameras, Preliminary Requirements Review - english version, May 2014.
+* [pwsat2_a_cam_prr-pl_2014-04.pdf](https://github.com/PW-Sat2/Documentation/raw/master/cam/pwsat2_a_cam_prr-pl_2014-04.pdf) - PW-SAT2 documentation, Phase A of the project, Cameras, Preliminary Requirements Review - polish version, April 2014.
+* [pwsat2_b_cam_pdr_2015-08.pdf](https://github.com/PW-Sat2/Documentation/raw/master/cam/pwsat2_b_cam_pdr_2015-08.pdf) - PW-SAT2 documentation, Phase B of the project, Cameras, Preliminary Design Review, August 2015.
+
+Probably we will use this module (we purchased 4pcs at Conrad.pl):
+* [4D Systems Serial Camera Module datasheet](https://github.com/PW-Sat2/Documentation/raw/master/cam/cam_datasheet_4d-systems_serial-camera-module-ucam-ii.pdf)
+* [4D Systems Serial Camera Module page](http://www.conrad.com/ce/en/product/1307517/Camera-module----4D-Systems----uCAM-II)
+
 # COMM subsystem
 PW-Sat2 project documentation of the subsystem:
 * [pwsat2_a_comm_prr-en_2014-05.pdf](https://github.com/PW-Sat2/Documentation/raw/master/comm/pwsat2_a_comm_prr-en_2014-05.pdf) - PW-SAT2 documentation, Phase A of the project, Communication System, Preliminary Requirements Review - english version, May 2014.
@@ -75,6 +85,15 @@ External OBC links:
 * [ESL CubeComputer all necessary files](http://41.185.8.177/~cubespac/ClientDownloads/CubeComputer/)
 
 # Reference SunS
-External refSunS links:
-* [SSBV SunS datasheet](http://www.ssbv.com/resources/Datasheets/SSBV_CubeSat_Sun_Sensor_Datasheet_1h-.pdf)
+SSBV reference SunS documentation:
+* [SSBV SunS datasheet](https://github.com/PW-Sat2/Documentation/raw/master/sunsref/sunsref_datasheet_ssbv_cubesat-sun-sensor.pdf)
+
+External reference SunS links:
 * [SSBV SunS page](http://www.ssbv.com/ProductDatasheets/page39/page29/index.html)
+
+# SunS
+PW-Sat2 project documentation of the subsystem:
+* [pwsat2_0_suns_praca-inz-uwarowa.pdf](https://github.com/PW-Sat2/Documentation/raw/master/suns/pwsat2_0_suns_praca-inz-uwarowa.pdf) - The BSc thesis which describes the SunS.
+* [pwsat2_a_suns_prr-en_2014-05.pdf](https://github.com/PW-Sat2/Documentation/raw/master/suns/pwsat2_a_suns_prr-en_2014-05.pdf) - PW-SAT2 documentation, Phase A of the project, Sun Sensor, Preliminary Requirements Review - english version, May 2014.
+* [pwsat2_a_suns_prr-pl_2014-04.pdf](https://github.com/PW-Sat2/Documentation/raw/master/suns/pwsat2_a_suns_prr-pl_2014-04.pdf) - PW-SAT2 documentation, Phase A of the project, Sun Sensor, Preliminary Requirements Review - polish version, April 2014.
+* [pwsat2_b_suns_pdr_2015-08.pdf](https://github.com/PW-Sat2/Documentation/raw/master/suns/pwsat2_b_suns_pdr_2015-08.pdf) - PW-SAT2 documentation, Phase B of the project, Sun Sensor, Preliminary Design Review, August 2015.
