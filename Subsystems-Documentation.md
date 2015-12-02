@@ -67,5 +67,5 @@ External OBC links:
 
 # Reference SunS
 External refSunS links:
-* [SSBV, SunS, datasheet](http://www.ssbv.com/resources/Datasheets/SSBV_CubeSat_Sun_Sensor_Datasheet_1h-.pdf)
-* [SSBV, SunS, page](http://www.ssbv.com/ProductDatasheets/page39/page29/index.html)
+* [SSBV SunS datasheet](http://www.ssbv.com/resources/Datasheets/SSBV_CubeSat_Sun_Sensor_Datasheet_1h-.pdf)
+* [SSBV SunS page](http://www.ssbv.com/ProductDatasheets/page39/page29/index.html)
