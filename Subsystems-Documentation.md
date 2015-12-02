@@ -20,9 +20,9 @@ External ACC links:
 
 # ADCS subsystem
 PW-Sat2 project documentation of the subsystem:
-* [pwsat2_a_adcs_prr-en_2014-05.pdf](https://github.com/PW-Sat2/Documentation/raw/master/eps/pwsat2_a_adcs_prr-en_2014-05.pdf) - PW-SAT2 documentation, Phase A of the project, Attitude Determination and Control System, Preliminary Requirements Review - english version, May 2014.
-* [pwsat2_a_adcs_prr-pl_2014-04.pdf](https://github.com/PW-Sat2/Documentation/raw/master/eps/pwsat2_a_adcs_prr-pl_2014-04.pdf) - PW-SAT2 documentation, Phase A of the project, Attitude Determination and Control System, Preliminary Requirements Review - polish version, April 2014.
-* [pwsat2_b_adcs_pdr_2015-08.pdf](https://github.com/PW-Sat2/Documentation/raw/master/eps/pwsat2_b_adcs_pdr_2015-08.pdf) - PW-SAT2 documentation, Phase B of the project, Attitude Determination and Control System, Preliminary Design Review, August 2015.
+* [pwsat2_a_adcs_prr-en_2014-05.pdf](https://github.com/PW-Sat2/Documentation/raw/master/adcs/pwsat2_a_adcs_prr-en_2014-05.pdf) - PW-SAT2 documentation, Phase A of the project, Attitude Determination and Control System, Preliminary Requirements Review - english version, May 2014.
+* [pwsat2_a_adcs_prr-pl_2014-04.pdf](https://github.com/PW-Sat2/Documentation/raw/master/adcs/pwsat2_a_adcs_prr-pl_2014-04.pdf) - PW-SAT2 documentation, Phase A of the project, Attitude Determination and Control System, Preliminary Requirements Review - polish version, April 2014.
+* [pwsat2_b_adcs_pdr_2015-08.pdf](https://github.com/PW-Sat2/Documentation/raw/master/adcs/pwsat2_b_adcs_pdr_2015-08.pdf) - PW-SAT2 documentation, Phase B of the project, Attitude Determination and Control System, Preliminary Design Review, August 2015.
 
 ISIS ADCS Documentation:
 * [iMTQ Brochure](https://github.com/PW-Sat2/Documentation/raw/master/adcs/adcs_brochure_isis_imtq.pdf)
