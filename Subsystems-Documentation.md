@@ -11,13 +11,6 @@ PW-Sat2 project documentation of the subsystem:
 * [pwsat2_a_adcs_prr-pl_2014-04.pdf](https://github.com/PW-Sat2/Documentation/raw/master/eps/pwsat2_a_adcs_prr-pl_2014-04.pdf) - PW-SAT2 documentation, Phase A of the project, Attitude Determination and Control System, Preliminary Requirements Review - polish version, April 2014.
 * [pwsat2_b_adcs_pdr_2015-08.pdf](https://github.com/PW-Sat2/Documentation/raw/master/eps/pwsat2_b_adcs_pdr_2015-08.pdf) - PW-SAT2 documentation, Phase B of the project, Attitude Determination and Control System, Preliminary Design Review, August 2015.
 
-# Antenna module
-An antenna module is a part of communication subsystem of the satellite. Documentation of the antenna module is shown below:
-* [ISIS Deployable Antenna System Datasheet](https://github.com/PW-Sat2/Documentation/raw/master/ant/ant_datasheet_isis_ants.pdf)
-* [ISIS Deployable Antenna System Optionsheet](https://github.com/PW-Sat2/Documentation/raw/master/ant/ant_optionsheet_isis_ants.pdf)
-External links:
-* [ISIS Deployable Antenna System page](http://www.cubesatshop.com/index.php?page=shop.product_details&flypage=flypage.tpl&product_id=66&category_id=6&option=com_virtuemart&Itemid=70)
-
 ISIS Documentation:
 * [iMTQ Brochure](https://github.com/PW-Sat2/Documentation/raw/master/adcs/adcs_brochure_isis_imtq.pdf)
 * [iMTQ Interface Control Document](https://github.com/PW-Sat2/Documentation/raw/master/adcs/adcs_icd_isis_imtq.pdf)
@@ -25,6 +18,13 @@ ISIS Documentation:
 
 External links:
 * [ISIS iMTQ page](http://www.cubesatshop.com/index.php?page=shop.product_details&flypage=flypage.tpl&product_id=102&category_id=7&option=com_virtuemart&Itemid=69)
+
+# Antenna module
+An antenna module is a part of communication subsystem of the satellite. Documentation of the antenna module is shown below:
+* [ISIS Deployable Antenna System Datasheet](https://github.com/PW-Sat2/Documentation/raw/master/ant/ant_datasheet_isis_ants.pdf)
+* [ISIS Deployable Antenna System Optionsheet](https://github.com/PW-Sat2/Documentation/raw/master/ant/ant_optionsheet_isis_ants.pdf)
+External links:
+* [ISIS Deployable Antenna System page](http://www.cubesatshop.com/index.php?page=shop.product_details&flypage=flypage.tpl&product_id=66&category_id=6&option=com_virtuemart&Itemid=70)
 
 # COMM subsystem
 
