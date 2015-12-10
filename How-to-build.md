@@ -1,0 +1,56 @@
+# Tools needed
+Build process requires following tools:
+* CMake
+* GNU ARM Embedded toolchain (gcc-arm-none-eabi)
+* Tools for build system used by CMake (e.g. GNU make)
+* [Optional] QEmu with EFM32GG990 support (our fork)
+
+## Ready-made pack for Windows
+For Windows people ready-made pack with all necessary tools is located here (TODO: host zip somewhere).
+After unpacking, add `bin` directory to `PATH`.
+
+# Building
+1. Clone repository
+1. Go to cloned repository directory
+1. Create directory `build` for CMake stuff
+1. Go to `build` directory
+1. Run `cmake -G <generator> ..` (`<generator>` can be e.g. `Unix Makefiles` - for Windows too!)
+1. Build using selected build system (`make` for Makefiles)
+
+# Outputs
+All output are located inside `build\DevBoard` directory. 
+* `bin\pwsat` - ELF file with main project
+* `bin\pwsat.hex` - HEX file with main project
+* `bin\ut` - ELF file with unit tests project
+
+# Running Unit Tests 
+Unit tests can be run on QEmu emulated device (EFM32GG990F1024). To run binaries call target `run_tests`:
+````
+build> make run_tests
+[ 92%] Built target platform
+[100%] Built target ut
+[==========] Running 3 tests from 1 test case.
+[----------] Global test environment set-up.
+[----------] 3 tests from MyTest
+[ RUN      ] MyTest.MyName
+Running my test
+D:/tmp/testing/obc/test/test.cpp:9: Failure
+Value of: 4
+Expected: 2
+[  FAILED  ] MyTest.MyName (0 ms)
+[ RUN      ] MyTest.ThisOneWorks
+Running my second test
+[       OK ] MyTest.ThisOneWorks (0 ms)
+[ RUN      ] MyTest.WritingFiles
+[       OK ] MyTest.WritingFiles (0 ms)
+[----------] 3 tests from MyTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 1 test case ran. (0 ms total)
+[  PASSED  ] 2 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] MyTest.MyName
+
+ 1 FAILED TEST
+[100%] Built target run_tests
+````
