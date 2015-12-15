@@ -3,6 +3,7 @@ Build process requires following tools:
 * CMake
 * GNU ARM Embedded toolchain (gcc-arm-none-eabi)
 * Tools for build system used by CMake (e.g. GNU make)
+* SEGGER J-Link (https://www.segger.com/jlink-software.html)
 * [Optional] QEmu with EFM32GG990 support (our fork)
 
 ## Ready-made pack for Windows
