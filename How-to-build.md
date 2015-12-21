@@ -7,7 +7,7 @@ Build process requires following tools:
 * [Optional] QEmu with EFM32GG990 support (our fork)
 
 ## Ready-made pack for Windows
-For Windows people ready-made pack with all necessary tools is located in FP LAN: \\morpheus\pub-Transfer\m\mnowak\PWSat-Toolchain.zip.
+For Windows people ready-made pack with all necessary tools is located in FP LAN: \\\morpheus\pub-Transfer\m\mnowak\PWSat-Toolchain.zip.
 After unpacking, add `bin` directory to `PATH`.
 
 # Building
