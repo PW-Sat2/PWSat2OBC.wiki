@@ -10,6 +10,10 @@ Build process requires following tools:
 For Windows people ready-made pack with all necessary tools is located in FP LAN: \\\morpheus\pub-Transfer\m\mnowak\PWSat-Toolchain.zip.
 After unpacking, add `bin` directory to `PATH`.
 
+## Unix - Ubuntu 15.10
+Quick start packages:
+* `apt-get install cmake gcc-arm-none-eabi`
+
 # Building
 1. Clone repository
 1. Go to cloned repository directory
