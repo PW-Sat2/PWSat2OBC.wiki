@@ -1,4 +1,5 @@
 # [Home](https://github.com/PW-Sat2/PWSat2OBC/wiki)
 # [Definitions](https://github.com/PW-Sat2/PWSat2OBC/wiki/Definitions)
+# [How to build](https://github.com/PW-Sat2/PWSat2OBC/wiki/How-to-build)
 # Meetings
 * [Meeting 21_11_2015](https://github.com/PW-Sat2/PWSat2OBC/wiki/21_11_2015_summary_meeting)
