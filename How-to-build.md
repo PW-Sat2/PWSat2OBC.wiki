@@ -4,7 +4,7 @@ Build process requires following tools:
 * GNU ARM Embedded toolchain (gcc-arm-none-eabi)
 * Tools for build system used by CMake (e.g. GNU make)
 * SEGGER J-Link (https://www.segger.com/jlink-software.html)
-* [Optional] QEmu with EFM32GG990 support (our fork)
+* [Optional] QEmu with EFM32GG990 support (our fork, https://github.com/PW-Sat2/qemu/releases/tag/v2.4.1-efm)
 
 ## Ready-made pack for Windows
 For Windows people ready-made pack with all necessary tools is located in FP LAN: \\\morpheus\pub-Transfer\m\mnowak\PWSat-Toolchain.zip.
