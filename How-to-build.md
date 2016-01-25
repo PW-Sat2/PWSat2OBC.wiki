@@ -12,7 +12,8 @@ After unpacking, add `bin` directory to `PATH`.
 
 ## Unix - Ubuntu 15.10
 Quick start packages:
-* `apt-get install cmake gcc-arm-none-eabi`
+* `apt-get install cmake`
+* `wget https://launchpad.net/gcc-arm-embedded/4.9/4.9-2015-q3-update/+download/gcc-arm-none-eabi-4_9-2015q3-20150921-linux.tar.bz2`
 
 # Building
 1. Clone repository
