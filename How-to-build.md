@@ -14,6 +14,8 @@ After unpacking, add `bin` directory to `PATH`.
 Quick start packages:
 * `apt-get install cmake`
 * `wget https://launchpad.net/gcc-arm-embedded/4.9/4.9-2015-q3-update/+download/gcc-arm-none-eabi-4_9-2015q3-20150921-linux.tar.bz2`
+* `tar xf gcc-arm-none-eabi-4_9-2015q3-20150921-linux.tar.bz2`
+* Only 32-bits build is delivered so follow http://askubuntu.com/questions/297151/how-to-run-32-bit-programs-on-a-64-bit-system if you are using 64-bits Ubuntu
 * `export ARM_TOOLCHAIN=(...)/gcc-arm-none-eabi-4_9-2015q3/bin/`
 
 # Building
