@@ -14,6 +14,7 @@ After unpacking, add `bin` directory to `PATH`.
 Quick start packages:
 * `apt-get install cmake`
 * `wget https://launchpad.net/gcc-arm-embedded/4.9/4.9-2015-q3-update/+download/gcc-arm-none-eabi-4_9-2015q3-20150921-linux.tar.bz2`
+* `export ARM_TOOLCHAIN=(...)/gcc-arm-none-eabi-4_9-2015q3/bin/`
 
 # Building
 1. Clone repository
