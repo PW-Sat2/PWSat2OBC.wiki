@@ -3,7 +3,7 @@
 1. Download Eclipse C++ (http://www.eclipse.org/downloads/)
 1. Create `build` folder as sibling to source folder
 1. Go to `build` folder
-1. Run `cmake -G "Eclipse CDT4 - Unix Makefiles" -DCMAKE_ECLIPSE_GENERATE_SOURCE_PROJECT=TRUE <path to source folder>`
+1. Run `cmake -G "Eclipse CDT4 - Unix Makefiles" -DCMAKE_ECLIPSE_GENERATE_SOURCE_PROJECT=TRUE <path to source folder>`(use `Eclipse CDT4 - MinGW Makefiles` on Windows)
 1. In Eclipse, select __Import...__, 
 1. Select __General -> Existing project into workspace__, click __Next__
 1. Select root directory: build folder
