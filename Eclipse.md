@@ -23,6 +23,12 @@ Now project is imported into Eclipse. Make targets are available in 'Make target
 1. Select __Project -> C/C++ Index -> Rebuild__
 
 ## GDB Hardware Debuggging
+1. Install `GNU ARM C/C++ JLink Debugging` from update site http://gnuarmeclipse.sourceforge.net/updates
+1. Open __Debug Configurations__
+1. Create new __GDB Segger JLink Debugging`
+1. In __C/C++ Application__ select `build\<platform>\bin\pwsat` file
+1. On __Debugger__ tab enter path to `JLinkGDBServerCL.exe` file
+1. In __Device name__ enter `EFM32GG990F1024`
 __TODO__
 
 ## GTest runner
