@@ -29,6 +29,7 @@ Now project is imported into Eclipse. Make targets are available in 'Make target
 1. In __C/C++ Application__ select `build\<platform>\bin\pwsat` file
 1. On __Debugger__ tab enter path to `JLinkGDBServerCL.exe` file
 1. In __Device name__ enter `EFM32GG990F1024`
+1. In __GDB Client Setup -> Executable__ enter path to `arm-none-eabi-gdb` from GCC toolchain
 
 ## GTest runner
 __TODO__
