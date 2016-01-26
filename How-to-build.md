@@ -23,7 +23,7 @@ Quick start packages:
 1. Go to cloned repository directory
 1. Create directory `build` for CMake stuff
 1. Go to `build` directory
-1. Run `cmake -G <generator> ..` (`<generator>` can be e.g. `Unix Makefiles` - for Windows too!)
+1. Run `cmake -G <generator> ..` (`<generator>` can be e.g. `Unix Makefiles` for Linux and `MinGW Makefiles` for Windows)
 1. Build using selected build system (`make` for Makefiles)
 
 # Outputs
