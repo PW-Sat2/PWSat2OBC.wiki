@@ -16,3 +16,7 @@ Software parts:
 * PC device mocks - written in Python
 
 All software stuff around mockups are located in [device-mock](https://github.com/PW-Sat2/device-mock) repository.
+
+# Benchmarks
+
+* I2C - 6ms per 15bytes in write-read scenario
