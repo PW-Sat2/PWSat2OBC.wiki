@@ -19,4 +19,4 @@ All software stuff around mockups are located in [device-mock](https://github.co
 
 # Benchmarks
 
-* I2C - 6ms per 15bytes in write-read scenario
+* I2C - 6ms per 15 bytes in write-read scenario
