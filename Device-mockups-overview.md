@@ -16,6 +16,7 @@
                |          |
                ------------
 
+
 Hardware parts:
 * OBC dev board - EFM32GG990F1024
 * AVR microcontroller (e.g. Arduino Mini Pro)
