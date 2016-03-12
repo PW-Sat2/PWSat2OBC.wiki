@@ -87,6 +87,7 @@ External OBC links:
 # Reference SunS
 SSBV reference SunS documentation:
 * [SSBV SunS datasheet](https://github.com/PW-Sat2/Documentation/raw/master/sunsref/sunsref_datasheet_ssbv_cubesat-sun-sensor.pdf)
+* [SSBV SunS ICD](https://github.com/PW-Sat2/Documentation/raw/master/sunsref/sunsref_icd_ssbv_cubesat-sun-sensor.pdf)
 
 External reference SunS links:
 * [SSBV SunS page](http://www.ssbv.com/ProductDatasheets/page39/page29/index.html) - now the link is not active
