@@ -12,7 +12,7 @@ The ACC module is a part of the EPS subsystem.
 GOMSpace ACC Documentation:
 * [NanoPower Battery Datasheet](https://github.com/PW-Sat2/Documentation/raw/master/acc/acc_datasheet_gomspace_nanopower-battery.pdf)
 * [NanoPower BP Series Datasheet](https://github.com/PW-Sat2/Documentation/raw/master/acc/acc_datasheet_gomspace_nanopower-bp-series.pdf)
-* [NanoPower BP4 Optionsheet](https://github.com/PW-Sat2/Documentation/raw/master/acc/acc_optionsheet_gomspace_nanopower-bp4.pdf.pdf)
+* [NanoPower BP4 Optionsheet](https://github.com/PW-Sat2/Documentation/raw/master/acc/acc_optionsheet_gomspace_nanopower-bp4.pdf)
 
 External ACC links:
 * [NanoPower BP4 Batery Pack page](http://gomspace.com/index.php?p=products-bp4)
