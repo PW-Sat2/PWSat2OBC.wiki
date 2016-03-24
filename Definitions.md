@@ -18,13 +18,17 @@ TODO: Add terms definitions
 
 **EPS** – Electrical Power System
 
-**FDIR** – Fault detection, isolation and recovery
+**FDIR** – Fault Detection, Isolation and Recovery
 
-**DT** – Deployment Team
+**HK** - HouseKeeping data
 
 **ICD** – Interface Control Document
 
+**LCL** - Latch-up Current Limiter
+
 **MA** – Mission Analysis
+
+**MPPT** - Maximum Power Point Tracking
 
 **OBC** – On-board Computer
 
