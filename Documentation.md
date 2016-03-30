@@ -87,6 +87,9 @@ External OBC links:
 * [ESL CubeComputer CubeComputer page](http://www.cubespace.co.za/#!cubecomputer/cvgy)
 * [ESL CubeComputer all necessary files](http://41.185.8.177/~cubespac/ClientDownloads/CubeComputer/)
 
+Reports:
+* [ICs Identification on OBC from ESL](https://github.com/PW-Sat2/Documentation/raw/master/obc/obc_ics-identification.pdf)
+
 # Reference SunS
 SSBV reference SunS documentation:
 * [SSBV SunS datasheet](https://github.com/PW-Sat2/Documentation/raw/master/sunsref/sunsref_datasheet_ssbv_cubesat-sun-sensor.pdf)
