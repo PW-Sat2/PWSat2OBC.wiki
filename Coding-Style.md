@@ -202,7 +202,7 @@ Naming is one of the most important aspects, which cannot be ignored.
 
 PW-Sat2 uses [Camel Case](https://en.wikipedia.org/wiki/CamelCase) naming convention for all declared/defined symbols with some exceptions. 
 
-Names should be descriptive and represent the purpose of the symbol, but **do not** go to the extremes and use names like *temporaryObjectCounterWithCorrection*. Too long names do provide much value and only take long time to type. Try to avoid single/double character names except for special cases like temporaries or loop counters. Avoid using abbreviations.
+Names should be descriptive and represent the purpose of the symbol, but **do not** go to the extremes and use names like *temporaryObjectCounterWithCorrection*. Too long names do not provide much value and only take long time to type. Try to avoid single/double character names except for special cases like temporaries or loop counters. Avoid using abbreviations.
 
 **Do not** try to encode symbol type into its name, this so-called Hungarian notation does not provide much value and the compiler already knows the types of the symbols and can check them at compile time.
 
