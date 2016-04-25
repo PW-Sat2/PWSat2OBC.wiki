@@ -14,7 +14,7 @@ Do not put multiple statements in single line. Such style is much more error pro
 #### Breaking long lines
 
 Since code is much more read then it is actually written the code style should be at first as much readable as possible. 
-Statements that are longer than 80 characters should be broken into multiple lines. Exceeding this limit is discouraged but it is allowed as long as it does not inhibit readability and breaking such long statement into multiple lines would have negative impact. 
+Statements that are longer than 120 characters should be broken into multiple lines. Exceeding this limit is discouraged but it is allowed as long as it does not inhibit readability and breaking such long statement into multiple lines would have negative impact. 
 
 When statement is broken in to multiple lines each of the subsequent lines should be indented to the next level than level of the original statement beginning:
 
@@ -255,7 +255,7 @@ Following is still not yet complete [clang-format](http://clang.llvm.org/docs/Cl
     BreakBeforeBraces: Allman
 
     BreakBeforeTernaryOperators: false
-    ColumnLimit: 80
+    ColumnLimit: 120
 
     ContinuationIndentWidth: 4
     Cpp11BracedListStyle: false
