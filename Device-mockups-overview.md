@@ -22,11 +22,15 @@ Hardware parts:
 * AVR microcontroller (e.g. Arduino Mini Pro)
 * FT4232H - Serial over USB converter
 * [Optional] Logic Analyzer (Saleae etc.)
+
+
 * [Optional] AVR programmer
 
 # Interfaces
 * Mock exposes I2C and SPI interface as slave
 * UART is used to communicate with PC 
+
+All interfaces should be exposed twice allowing easy connection of logic analyzer
 
 # Mockups software overview
 
