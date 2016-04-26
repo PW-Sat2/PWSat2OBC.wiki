@@ -3,7 +3,7 @@
 # Mockups hardware schematic
 
        ---------          ----------         ----------          ----------
-       |       |    I2C   |        |  UART   |        |   USB    |        |
+       |       | I2C/SPI  |        |  UART   |        |   USB    |        |
        |  OBC  | <======> |   AVR  | <=====> | FT4232 | <======> |   PC   |
        |       |    ||    |        |         |        |          |        |
        ---------    ||    ----------         ----------          ----------
@@ -24,7 +24,13 @@ Hardware parts:
 * [Optional] Logic Analyzer (Saleae etc.)
 * [Optional] AVR programmer
 
+# Interfaces
+* Mock exposes I2C and SPI interface as slave
+* UART is used to communicate with PC 
+
 # Mockups software overview
+
+AVR acts as a catch-all slave device. Relaying on i2c clock-streching is communicates with PC using UART. Software on PC can interpret and prepare response that will be sent back to master device. In case of SPI there are two possible solutions: write dedicated AVR software that will be able to act as specific device or introduce some loop on OBC to ignore bytes not starting with specific preamble (should be possible with gyro). 
 
 Software parts:
 * AVR serial-to-i2c converter - written in C
