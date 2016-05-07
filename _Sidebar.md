@@ -4,4 +4,5 @@
 # [Device mockups](https://github.com/PW-Sat2/PWSat2OBC/wiki/Device-mockups-overview)
 # [Eclipse](https://github.com/PW-Sat2/PWSat2OBC/wiki/Eclipse)
 # Meetings
-* [Meeting 21_11_2015](https://github.com/PW-Sat2/PWSat2OBC/wiki/21_11_2015_summary_meeting)
+* [Meeting 21.11.2015](https://github.com/PW-Sat2/PWSat2OBC/wiki/21_11_2015_summary_meeting)
+* [Weekly 20.04.2016] (https://github.com/PW-Sat2/PWSat2OBC/wiki/Weekly-20-04-2016)
