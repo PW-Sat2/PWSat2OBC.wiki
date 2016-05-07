@@ -1,4 +1,4 @@
-Quick review
+#Quick review
 	
 * [ ] Grzesiek - COMM - mocking?   ----- actually we can mock any I2C --- Grzesiek will prepare module of COMM.
 * [x] We need to decide payload architecture --- OBC workshop -- moved to agenda
@@ -15,6 +15,6 @@ Quick review
 * [ ] Ernest will write about problems with compilaction --- put tht on OBC channel
 * How is going on with camera - Rafał?
 
-Still on list:
+#Still on list:
 * PRD - OBC - ESA recommendation - we should see that and analyse
 * Phase B - finish that. 
