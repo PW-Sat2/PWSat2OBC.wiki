@@ -49,6 +49,7 @@ PW-Sat2 project documentation of the subsystem:
 Probably we will use this module (we purchased 4pcs at Conrad.pl):
 * [4D Systems Serial Camera Module datasheet](https://github.com/PW-Sat2/Documentation/raw/master/cam/cam_datasheet_4d-systems_serial-camera-module-ucam-ii.pdf)
 * [4D Systems Serial Camera Module page](http://www.conrad.com/ce/en/product/1307517/Camera-module----4D-Systems----uCAM-II)
+* [4D Systems Serial Camera Module PC software](http://www.4dsystems.com.au/product/4D_Workshop_4_IDE)
 
 # COMM subsystem
 PW-Sat2 project documentation of the subsystem:
