@@ -16,6 +16,10 @@
  * RX from serial port to TX on starter kit (pin PD4)
  * TX from serial port to RX on starter kit (pin PD5)
  * RTS from serial port to RST on starter kit
+ * GND from serial port to GND on starter kit
+* Starter Kit <-> DeviceMock
+ * GND
+ * I2C bus: SDA (PC4), SCL (PC5)
 
 # Serial ports
 Two serial ports are used in integration tests:
