@@ -8,3 +8,4 @@
 * [Weekly 20.04.2016] (https://github.com/PW-Sat2/PWSat2OBC/wiki/Weekly-20-04-2016)
 * [Weekly 4.05.2016] (https://github.com/PW-Sat2/PWSat2OBC/wiki/Weekly-4.05.2016)
 * [[Weekly 11.05.2016]]
+* [[Weekly 02.06.2016]]
