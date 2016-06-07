@@ -28,6 +28,8 @@ ISIS ADCS Documentation:
 * [iMTQ Brochure](https://github.com/PW-Sat2/Documentation/raw/master/adcs/adcs_brochure_isis_imtq.pdf)
 * [iMTQ Interface Control Document](https://github.com/PW-Sat2/Documentation/raw/master/adcs/adcs_icd_isis_imtq.pdf)
 * [iMTQ Optionsheet](https://github.com/PW-Sat2/Documentation/raw/master/adcs/adcs_optionsheet_isis_imtq.pdf)
+* [iMTQ Test Report](https://github.com/PW-Sat2/Documentation/raw/master/adcs/adcs_test-report_isis_imtq.pdf)
+* [iMTQ User Manual](https://github.com/PW-Sat2/Documentation/raw/master/adcs/adcs_user-manual_isis_imtq.pdf)
 
 External ADCS links:
 * [ISIS iMTQ page](http://www.cubesatshop.com/index.php?page=shop.product_details&flypage=flypage.tpl&product_id=102&category_id=7&option=com_virtuemart&Itemid=69)
@@ -36,6 +38,8 @@ External ADCS links:
 An antenna module is a part of communication subsystem of the satellite. Documentation of the antenna module is shown below:
 * [ISIS Deployable Antenna System Datasheet](https://github.com/PW-Sat2/Documentation/raw/master/ant/ant_datasheet_isis_ants.pdf)
 * [ISIS Deployable Antenna System Optionsheet](https://github.com/PW-Sat2/Documentation/raw/master/ant/ant_optionsheet_isis_ants.pdf)
+* [ISIS Deployable Antenna System Test Report](https://github.com/PW-Sat2/Documentation/raw/master/ant/ant_test-report_isis_ants.pdf)
+* [ISIS Deployable Antenna System User Manual](https://github.com/PW-Sat2/Documentation/raw/master/ant/ant_user-manual_isis_ants.pdf)
 
 External Antenna links:
 * [ISIS Deployable Antenna System page](http://www.cubesatshop.com/index.php?page=shop.product_details&flypage=flypage.tpl&product_id=66&category_id=6&option=com_virtuemart&Itemid=70)
@@ -58,8 +62,10 @@ PW-Sat2 project documentation of the subsystem:
 * [pwsat2_b_comm_pdr_2015-08.pdf](https://github.com/PW-Sat2/Documentation/raw/master/comm/pwsat2_b_comm_pdr_2015-08.pdf) - PW-SAT2 documentation, Phase B of the project, Communication System, Preliminary Design Review, August 2015.
 
 ISIS COMM Documentation:
-* [TRXVU Interface Control Document](https://github.com/PW-Sat2/Documentation/raw/master/comm/comm_icd_isis_trxvu.pdf)
+* [TRXVU Interface Control Document - Old](https://github.com/PW-Sat2/Documentation/raw/master/comm/comm_icd_isis_trxvu.pdf)
+* [TRXVU Interface Control Document - New](https://github.com/PW-Sat2/Documentation/raw/master/comm/comm_icd_isis_trxvu_new.pdf)
 * [TRXVU Optionsheet](https://github.com/PW-Sat2/Documentation/raw/master/comm/comm_optionsheet_isis_trxvu.pdf)
+* [TRXVU Test Report](https://github.com/PW-Sat2/Documentation/raw/master/comm/comm_test-report_trxvu.pdf)
 
 External COMM links:
 * [ISIS TRXVU page](http://www.cubesatshop.com/index.php?page=shop.product_details&flypage=flypage.tpl&product_id=11&category_id=5&option=com_virtuemart&Itemid=67)
