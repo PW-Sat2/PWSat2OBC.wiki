@@ -12,6 +12,6 @@ New tasks/Reminders:
 * [ ] start writing Phase C documentation for OBC - (Daniel)
 * [ ] still we haven't got static code analysis - it`s on Trello (Łukasz list)
 
-## Other:
-** Engineering Model of OBC - ask if we can borrow for some time
-** consider to buy DevKit from the same company as OBC
+## Other
+* Engineering Model of OBC - ask if we can borrow for some time
+* consider to buy DevKit from the same company as OBC
