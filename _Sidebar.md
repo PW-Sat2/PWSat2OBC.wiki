@@ -1,5 +1,6 @@
 # [Home](https://github.com/PW-Sat2/PWSat2OBC/wiki)
 # [Definitions](https://github.com/PW-Sat2/PWSat2OBC/wiki/Definitions)
+# [Documentation](https://github.com/PW-Sat2/PWSat2OBC/wiki/Documentation)
 # [How to build](https://github.com/PW-Sat2/PWSat2OBC/wiki/How-to-build)
 # [Device mockups](https://github.com/PW-Sat2/PWSat2OBC/wiki/Device-mockups-overview)
 # [Eclipse](https://github.com/PW-Sat2/PWSat2OBC/wiki/Eclipse)
