@@ -2,7 +2,7 @@
 
 * Daniel - meeting with Jaro (people, funds). Meeting with new potential guy Marcin who will join to us on Saturday workshop, workshop organizing
 * Maciek - still working on file system and FLASH support - Yaffs
-* Łukasz - created Doxygen documentation (http://fp-sat-ci:8080/job/OBC/job/doxygen/Source_Code_Documentation/md_doc_CodingStyle.html)
+* Łukasz - created Doxygen [documentation](http://fp-sat-ci:8080/job/OBC/job/master/Source_Code_Documentation)
 * Łukasz - created init documentation to the code
 * Łukasz - COMM merged to the master - minimum working version
 * Ernest - has finished his task and needs to test that on three gyroscopes
