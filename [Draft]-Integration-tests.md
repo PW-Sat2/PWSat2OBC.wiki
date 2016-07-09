@@ -38,6 +38,8 @@ Integration tests can be run using CMake. For simplicity used serial ports can b
 
 `cmake -DMOCK_COM=COM42 -DOBC_COM=43 ..\src`
 
+or you can use make `edit_cache`, set ports, configure -> regenerate
+
 After that integration tests can be ran by calling `integration_tests` target is used build system. For Makefiles it will be:
 
 `make integration_test`
