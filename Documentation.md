@@ -111,3 +111,6 @@ PW-Sat2 project documentation of the subsystem:
 * [pwsat2_a_suns_prr-en_2014-05.pdf](https://github.com/PW-Sat2/Documentation/raw/master/suns/pwsat2_a_suns_prr-en_2014-05.pdf) - PW-SAT2 documentation, Phase A of the project, Sun Sensor, Preliminary Requirements Review - english version, May 2014.
 * [pwsat2_a_suns_prr-pl_2014-04.pdf](https://github.com/PW-Sat2/Documentation/raw/master/suns/pwsat2_a_suns_prr-pl_2014-04.pdf) - PW-SAT2 documentation, Phase A of the project, Sun Sensor, Preliminary Requirements Review - polish version, April 2014.
 * [pwsat2_b_suns_pdr_2015-08.pdf](https://github.com/PW-Sat2/Documentation/raw/master/suns/pwsat2_b_suns_pdr_2015-08.pdf) - PW-SAT2 documentation, Phase B of the project, Sun Sensor, Preliminary Design Review, August 2015.
+
+# Solar Panels
+[TBD]
