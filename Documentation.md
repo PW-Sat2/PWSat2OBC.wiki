@@ -113,4 +113,5 @@ PW-Sat2 project documentation of the subsystem:
 * [pwsat2_b_suns_pdr_2015-08.pdf](https://github.com/PW-Sat2/Documentation/raw/master/suns/pwsat2_b_suns_pdr_2015-08.pdf) - PW-SAT2 documentation, Phase B of the project, Sun Sensor, Preliminary Design Review, August 2015.
 
 # Solar Panels
-[TBD]
+Interface Control Documents for solar panels:
+* [Electrical ICD for solar wings](https://github.com/PW-Sat2/Documentation/raw/master/dt/solar-panels_icd_wings.pdf).
