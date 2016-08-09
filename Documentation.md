@@ -115,3 +115,6 @@ PW-Sat2 project documentation of the subsystem:
 # Solar Panels
 Interface Control Documents for solar panels:
 * [Electrical ICD for solar wings](https://github.com/PW-Sat2/Documentation/raw/master/dt/solar-panels_icd_wings.pdf).
+
+Assembly drawings for solar panels:
+* [Assembly drawings for 1U and 2U solar panels](https://github.com/PW-Sat2/Documentation/raw/master/dt/solar-panels_assembly_2u-and-1u-solar-panels.pptx).
