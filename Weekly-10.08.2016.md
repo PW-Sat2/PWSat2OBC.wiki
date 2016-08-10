@@ -15,7 +15,6 @@ We need to talk with COMM about the frame as GS waiting for that too!
 
 * Daniel to organize documentation meeting with Dominik
 * still start writing Phase C documentation for OBC - (Daniel)
- * check how does work storing and versioning docx document on google docs. Choose between docs, shp, drive?
 
 #Announcements
 **We are going to have OBC workshops at 20th of August**
