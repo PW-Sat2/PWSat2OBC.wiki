@@ -104,6 +104,7 @@ SSBV reference SunS documentation:
 
 External reference SunS links:
 * [SSBV SunS page](http://www.ssbv.com/ProductDatasheets/page39/page29/index.html) - now the link is not active
+* [NSS CubeSat Sun Sensor page](http://www.cubesatshop.com/product/nss-cubesat-sun-sensor/) - new company also sells this sensor
 
 # SunS
 PW-Sat2 project documentation of the subsystem:
