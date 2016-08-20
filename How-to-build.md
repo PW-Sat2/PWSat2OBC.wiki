@@ -33,7 +33,7 @@ All output are located inside `build\DevBoard` directory.
 * `bin\ut` - ELF file with unit tests project
 
 # Running Unit Tests 
-Unit tests can be run on QEmu emulated device (EFM32GG990F1024). To run binaries call target `run_tests`:
+Unit tests can be run on QEmu emulated device (EFM32GG990F1024). To run binaries call target `unit_tests.run`:
 ````
 build> make run_tests
 [ 92%] Built target platform
