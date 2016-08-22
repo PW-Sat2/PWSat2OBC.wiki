@@ -30,7 +30,7 @@ Quick start packages:
 All output are located inside `build\DevBoard` directory. 
 * `bin\pwsat` - ELF file with main project
 * `bin\pwsat.hex` - HEX file with main project
-* `bin\ut` - ELF file with unit tests project
+* `bin\unit_tests` - ELF file with unit tests project
 
 # Running Unit Tests 
 Unit tests can be run on QEmu emulated device (EFM32GG990F1024). To run binaries call target `unit_tests.run`:
