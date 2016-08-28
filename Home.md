@@ -15,4 +15,5 @@ This document was created to assist in the supervision of software development a
 In general, the document consists of four parts. The first part describes fundamentally the construction of the satellite and its subsystems and space environment. The second part describes the requirements for the process of creating, testing and documenting software. It describes a workflow of team members and determines the technology used. The third part contains a detailed description of the on-board computer and its relationship with subsystems. The content in this section is also functional and interface specifications.
 The fourth section sets out the plan for software testing. Functional and structural tests of classes, libraries, subsystem and coupled with each other subsystems.
 ## Related documents
-You can find project documentation at http://pw-sat.pl/dokumentacja/
+You can find project documentation at [Documentation subpage](https://github.com/PW-Sat2/PWSat2OBC/wiki/Documentation).
+Radiation effects on electronics and materials at: [Radiation-Effects](https://github.com/PW-Sat2/EPS/wiki/Radiation-Effects).
