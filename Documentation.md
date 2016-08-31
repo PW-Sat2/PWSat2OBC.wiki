@@ -40,6 +40,7 @@ An antenna module is a part of communication subsystem of the satellite. Documen
 * [ISIS Deployable Antenna System Optionsheet](https://github.com/PW-Sat2/Documentation/raw/master/ant/ant_optionsheet_isis_ants.pdf)
 * [ISIS Deployable Antenna System Test Report](https://github.com/PW-Sat2/Documentation/raw/master/ant/ant_test-report_isis_ants.pdf)
 * [ISIS Deployable Antenna System User Manual](https://github.com/PW-Sat2/Documentation/raw/master/ant/ant_user-manual_isis_ants.pdf)
+* [ISIS New Mounting Option for the AntS](https://github.com/PW-Sat2/Documentation/raw/master/ant/ant_new-mounting-option_isis_ants.pdf)
 
 External Antenna links:
 * [ISIS Deployable Antenna System page](http://www.cubesatshop.com/index.php?page=shop.product_details&flypage=flypage.tpl&product_id=66&category_id=6&option=com_virtuemart&Itemid=70)
