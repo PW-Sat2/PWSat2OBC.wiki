@@ -90,6 +90,7 @@ ESL OBC Documentation:
 * [CubeComputer Datasheet](https://github.com/PW-Sat2/Documentation/raw/master/obc/obc_datasheet_esl_cubecomputer.pdf)
 * [CubeComputer Getting Started Guide](https://github.com/PW-Sat2/Documentation/raw/master/obc/obc_getting-started-guide_esl_cubecomputer.pdf)
 * [CubeComputer Optionsheet](https://github.com/PW-Sat2/Documentation/raw/master/obc/obc_optionsheet_esl_cubecomputer.pdf)
+* Board Support Package shipped with a parcel - on FTP server: \organization\shipments\20151101_pendrive_abc\
 
 External OBC links:
 * [ESL CubeComputer CubeComputer page](http://www.cubespace.co.za/#!cubecomputer/cvgy)
