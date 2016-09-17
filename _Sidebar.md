@@ -4,7 +4,7 @@
 # How-to
 * [How to build](https://github.com/PW-Sat2/PWSat2OBC/blob/master/doc/HowToBuild.md)
 * [Integration tests](https://github.com/PW-Sat2/PWSat2OBC/blob/master/doc/IntegrationTests.md)
-* [Code style](https://github.com/PW-Sat2/PWSat2OBC/blob/master/doc/CodeStyle.md)
+* [Code style](https://github.com/PW-Sat2/PWSat2OBC/blob/master/doc/CodingStyle.md)
 * [Eclipse](https://github.com/PW-Sat2/PWSat2OBC/wiki/Eclipse)
 
 # [Device mockups](https://github.com/PW-Sat2/PWSat2OBC/wiki/Device-mockups-overview)
