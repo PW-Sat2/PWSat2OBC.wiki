@@ -15,3 +15,5 @@ Possible implementation of packet splitting.
 * [Radio ICD](https://github.com/PW-Sat2/Documentation/raw/master/comm/comm_icd_isis_trxvu_new.pdf)
 
 Important - to know what we can expect from COMM module.
+
+* [ESA packet telemetry](http://microelectronics.esa.int/vhdl/pss/PSS-04-106.pdf)
