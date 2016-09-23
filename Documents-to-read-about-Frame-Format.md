@@ -19,3 +19,5 @@ Important - to know what we can expect from COMM module.
 * [ESA packet telemetry](http://microelectronics.esa.int/vhdl/pss/PSS-04-106.pdf)
 
 * [SwissCube](http://swisscube-live.ch/Publish/S3-BC-SE-1-1b-AX.25%20Transfer%20Frames%20Format.pdf)
+
+* [SwissCube Setup](https://susf.co.uk/wiki/doku.php?id=cubesat_ground_station:pc_setup)
