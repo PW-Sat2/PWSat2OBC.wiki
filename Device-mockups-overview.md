@@ -61,9 +61,18 @@ Commands send from PC to DeviceMock uses similar format
 To allow recovery from invalid state (like partially received command) extra start character is needed (`S`) at the begining of command. Also each `S` in size/data needs to be escaped by prepending it with another `S` (e.g. `XSZ` should be sent as `XSSZ`).
 
 ## Commands
-| Direction | Name | Code | Data | 
-|-----------|------|------|------|
-| TBC|
+| Direction  |  Name   | Code  | Data      | 
+|------------|---------|-------|-----------|
+| Mock -> PC | Version | `0x1` | `Version` |
+| Mock -> PC | Write   | `0x2` | `Address` `Data` |
+| PC -> Mock | ReadResponse | `0x3` | `Data` |
+| PC -> Mock | I2C Disable | `0x4`| _None_ |
+| PC -> Mock | I2C Enable | `0x5` | _None_ |
+| PC -> Mock | Restart | `0x6`| _None_ |
+| PC -> Mock | I2C Free | `0x7`| _None_ |
+| PC -> Mock | Stop | `0x8`| _None_ |
+| Mock -> PC | Stopped | `0x9`| _None_ |
+
 
 ## I2C transfer flow
 I2C write-read transfer is composed by few steps:
