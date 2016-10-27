@@ -30,3 +30,29 @@ Response: [see below]
 * After TBD seconds interleave dynamics data with image (50/50% TBC)
 * After TBD seconds return to operational mode
 
+## SunS experiment
+Parameters: none
+Response: ???
+???
+
+## Sunpointing
+Parameters: none
+Response: none
+* Enable PLD (gyro + mgtm)
+* Start sending full telemetry for TBD seconds
+* Start sunpointing algorithm
+* TBD disabling algorithm
+
+## Detumble
+Parameters: which detumbling (Paweł vs iMTQ)
+Response: none
+* If sunpointing enabled than disable it
+* Enable detumbling (algorithm depend on parameter)
+
+## Take photo
+Parameters: which camera, (TBD photo count)
+Response: photo
+* Turn on CAM (parameter)
+* Take photo and record it to memory
+* Send photo to ground
+
