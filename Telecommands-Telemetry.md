@@ -56,3 +56,8 @@ Response: photo
 * Take photo and record it to memory
 * Send photo to ground
 
+## Perform power cycle
+Parameters: none
+Response: none
+* Disable all subsystems
+* Send command to EPS to perform full power cycle
