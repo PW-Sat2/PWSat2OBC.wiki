@@ -1,0 +1,32 @@
+# Telecommands
+
+## go to safe mode
+Parameters: none
+Response: none
+
+## request full telemetry
+Parameters: none
+Response: send full telemetry for enabled subsystems
+Satellite sends full telemetry for every enabled subsystem.
+
+## enable full telemetry
+Parameters: none (or time) TBC
+Response: none
+For 5 (TBD) minutes satellite sends full telemetry for every enabled subsystem each 10 seconds (TBD).
+
+## emergency sail deployment
+Parameters: none
+Response: none
+Command works only in safe mode.
+Satellite only deploys sail without turning on any other subsystems and disables iMTQ.
+
+## sail experiment
+Parameters: none
+Response: [see below]
+* Turn on all satellite dynamics measurements (gyro + magnetometers (PLD + iMTQ)) for TBD seconds and write them to memory
+* Turn on CAMs and record TBD seconds to memory
+* Start sending dynamics data for TBD seconds
+* Turn on thermal knives
+* After TBD seconds interleave dynamics data with image (50/50% TBC)
+* After TBD seconds return to operational mode
+
