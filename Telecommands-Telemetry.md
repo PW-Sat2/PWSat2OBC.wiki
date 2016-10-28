@@ -1,82 +1,77 @@
 # Telecommands
 
-## go to safe mode
-Parameters: none
+## Go to Safe Mode
+* Parameters: none
+* Response: none
 
-Response: none
-
-## request full telemetry
-Parameters: none
-
-Response: send full telemetry for enabled subsystems
+## Request for full telemetry
+* Parameters: none
+* Response: send full telemetry for enabled subsystems
 
 Satellite sends full telemetry for every enabled subsystem.
 
-## enable full telemetry
-Parameters: none (or time) TBC
-
-Response: none
+## Enable full telemetry
+* Parameters: none (or time) TBC
+* Response: none
 
 For 5 (TBD) minutes satellite sends full telemetry for every enabled subsystem each 10 seconds (TBD).
 
-## emergency sail deployment
-Parameters: none
+## Emergency SAIL deployment
+* Parameters: none
+* Response: none
 
-Response: none
-
-Command works only in safe mode.
+For safety reasons, this command works only in safe mode.
 Satellite only deploys sail without turning on any other subsystems and disables iMTQ.
 
-## sail experiment
-Parameters: none
+## Perform SAIL experiment
+* Parameters: none
+* Response: [see below]
 
-Response: [see below]
+Performs on-board commands sequence:
+> * Turn on all satellite dynamics measurements (gyro + magnetometers (PLD + iMTQ)) for TBD seconds and write them to memory
+> * Turn on CAMs and record TBD seconds to memory
+> * Start sending dynamics data for TBD seconds
+> * Turn on thermal knives
+> * After TBD seconds interleave dynamics data with image (50/50% TBC)
+> * After TBD seconds return to operational mode
 
-* Turn on all satellite dynamics measurements (gyro + magnetometers (PLD + iMTQ)) for TBD seconds and write them to memory
-* Turn on CAMs and record TBD seconds to memory
-* Start sending dynamics data for TBD seconds
-* Turn on thermal knives
-* After TBD seconds interleave dynamics data with image (50/50% TBC)
-* After TBD seconds return to operational mode
-
-## SunS experiment
-Parameters: none
-
-Response: ???
+## Perform SunS experiment
+* Parameters: none
+* Response: ???
 
 ???
 
-## Sunpointing
-Parameters: none
+## Perform Sunpointing experiment
+* Parameters: none
+* Response: none
 
-Response: none
-
-* Enable PLD (gyro + mgtm)
-* Start sending full telemetry for TBD seconds
-* Start sunpointing algorithm
-* TBD disabling algorithm
+Performs on-board commands sequence:
+> * Enable PLD (gyro + mgtm)
+> * Start sending full telemetry for TBD seconds
+> * Start sunpointing algorithm
+> * TBD disabling algorithm
 
 ## Detumble
-Parameters: which detumbling (Paweł vs iMTQ)
+* Parameters: which detumbling (Paweł vs iMTQ)
+* Response: none
 
-Response: none
+Performs on-board commands sequence:
+> * If sunpointing enabled than disable it
+> * Enable detumbling (algorithm depend on parameter)
 
-* If sunpointing enabled than disable it
-* Enable detumbling (algorithm depend on parameter)
+## Take a photo
+* Parameters: which camera, (TBD photo count)
+* Response: photo
 
-## Take photo
-Parameters: which camera, (TBD photo count)
+Performs on-board commands sequence:
+> * Turn on CAM (parameter)
+> * Take photo and record it to memory
+> * Send photo to ground
 
-Response: photo
+## Perform full power cycle
+* Parameters: none
+* Response: none
 
-* Turn on CAM (parameter)
-* Take photo and record it to memory
-* Send photo to ground
-
-## Perform power cycle
-Parameters: none
-
-Response: none
-
-* Disable all subsystems
-* Send command to EPS to perform full power cycle
+Performs on-board commands sequence:
+> * Disable all subsystems
+> * Send command to EPS to perform full power cycle
