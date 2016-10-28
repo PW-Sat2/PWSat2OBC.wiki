@@ -14,6 +14,8 @@ TODO: Add terms definitions
 
 **DT** - Deployment Team
 
+**EGSE** - Electrical Ground Support Equipment
+
 **EOL** – End Of Life
 
 **EPS** – Electrical Power System
@@ -32,6 +34,10 @@ TODO: Add terms definitions
 
 **OBC** – On-board Computer
 
+**RBL** - Remove Before Launch
+
+**RLCL** -  Retriggerable Latching Current Limiter
+
 **SADS** – Solar Arrays Deployment System
 
 **SunS** – Sun Sensor
@@ -46,4 +52,10 @@ TODO: Add terms definitions
 
 **TBU** – To Be Updated
 
+**TC** - Telecommand
+
 **TCS** – Thermal Control System
+
+**TM** – Telemetry
+
+**WDT** – Watchdog timer
