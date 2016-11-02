@@ -75,3 +75,13 @@ Performs on-board commands sequence:
 Performs on-board commands sequence:
 > * Disable all subsystems
 > * Send command to EPS to perform full power cycle
+
+
+## SunS experiment
+* Parameters: how long data points are to be recorded in memory (1-66.6 min), frequency (0.1 - 5 Hz)
+* Response: SunS experiment started (ACK?)
+
+Performs on-board commands sequence:
+> * OBC disables ADCS detumbling
+> * Start record data: SunS RAW values, SunS ref RAW values (lowest skew & jitter possible), gyroscopes (rate)
+> * Experiment stop (data are stored in memory)
