@@ -35,21 +35,15 @@ Performs on-board commands sequence:
 > * After TBD seconds interleave dynamics data with image (50/50% TBC)
 > * After TBD seconds return to operational mode
 
-## Perform SunS experiment
-* Parameters: none
-* Response: ???
-
-???
-
 ## Perform Sunpointing experiment
-* Parameters: none
-* Response: none
+* Parameters: experiment duration; sampling frequency
+* Response: ACK
 
 Performs on-board commands sequence:
 > * Enable PLD (gyro + mgtm)
 > * Start sending full telemetry for TBD seconds
 > * Start sunpointing algorithm
-> * TBD disabling algorithm
+> * Disable algorithm
 
 ## Detumble
 * Parameters: which detumbling (Paweł vs iMTQ)
@@ -78,8 +72,8 @@ Performs on-board commands sequence:
 
 
 ## SunS experiment
-* Parameters: how long data points are to be recorded in memory (1-66.6 min), frequency (0.1 - 5 Hz)
-* Response: SunS experiment started (ACK?)
+* Parameters: experiment duration; sampling frequency
+* Response: ACK
 
 Performs on-board commands sequence:
 > * OBC disables ADCS detumbling
