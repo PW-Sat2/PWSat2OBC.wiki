@@ -4,6 +4,9 @@
 * Parameters: none
 * Response: none
 
+Performs on-board commands sequence:
+> * Just go to safe mode.
+
 ## Request for full telemetry
 * Parameters: none
 * Response: send full telemetry for enabled subsystems
@@ -11,10 +14,10 @@
 Satellite sends full telemetry for every enabled subsystem.
 
 ## Enable full telemetry
-* Parameters: none (or time) TBC
+* Parameters: none (or time) [TBC]
 * Response: none
 
-For 5 (TBD) minutes satellite sends full telemetry for every enabled subsystem each 10 seconds (TBD).
+For 5 [TBD] minutes satellite sends full telemetry for every enabled subsystem each 10 seconds (TBD).
 
 ## Emergency SAIL deployment
 * Parameters: none
@@ -28,12 +31,15 @@ Satellite only deploys sail without turning on any other subsystems and disables
 * Response: [see below]
 
 Performs on-board commands sequence:
-> * Turn on all satellite dynamics measurements (gyro + magnetometers (PLD + iMTQ)) for TBD seconds and write them to memory
-> * Turn on CAMs and record TBD seconds to memory
-> * Start sending dynamics data for TBD seconds
-> * Turn on thermal knives
-> * After TBD seconds interleave dynamics data with image (50/50% TBC)
-> * After TBD seconds return to operational mode
+> * Turn off ADCS' actuators.
+> * Turn on all satellite dynamics measurements (gyroscopes + magnetometers (PLD + iMTQ)) for [TBD] seconds and write them to memory.
+> * Turn on CAMs and record [TBD] seconds to memory.
+> * Start sending dynamics data for [TBD] seconds.
+> * Turn on thermal knives.
+> * After [TBD] seconds interleave dynamics data with image (50/50% TBC).
+> * After [TBD] seconds return to operational mode.
+
+All payload data are stored in memory. Next, the payload data can be downloaded on demand.
 
 ## Perform Sunpointing experiment
 * Parameters: experiment duration; sampling frequency
