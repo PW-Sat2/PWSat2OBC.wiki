@@ -76,8 +76,8 @@ PW-Sat2 project documentation of the subsystem:
 * [pwsat2_a_eps_prr-pl_2014-04.pdf](https://github.com/PW-Sat2/Documentation/raw/master/eps/pwsat2_a_eps_prr-pl_2014-04.pdf) - PW-SAT2 documentation, Phase A of the project, Electrical Power System, Preliminary Requirements Review - polish version, April 2014.
 * [pwsat2_b_eps_pdr_2015-08.pdf](https://github.com/PW-Sat2/Documentation/raw/master/eps/pwsat2_b_eps_pdr_2015-08.pdf) - PW-SAT2 documentation, Phase B of the project, Electrical Power System, Preliminary Design Review, August 2015.
 
-EPS ICDs:
-* [EPS software ICD draft](https://github.com/PW-Sat2/PWSat2OBC/wiki/EPS-sICD-Draft) - First draft of EPS sICD. It is't finished yet.
+EPS links:
+* [EPS software wiki](https://github.com/PW-Sat2/EPS/wiki)
 
 # Ground Station
 Please see the [GS](https://github.com/PW-Sat2/GS/wiki) wiki.
