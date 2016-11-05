@@ -1,1 +1,0 @@
-Moved to [OPERation](https://github.com/PW-Sat2/OPERation/wiki/Satellite-Modes) repository.
