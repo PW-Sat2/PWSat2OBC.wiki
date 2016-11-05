@@ -7,17 +7,6 @@ First of all, please to read overviews of each phase (to see ideas and changes):
 Next, select an appropriate subsystem and you can start to read your documentation.
 
 
-# ACC module
-The ACC module is a part of the EPS subsystem.
-GOMSpace ACC Documentation:
-* [NanoPower Battery Datasheet](https://github.com/PW-Sat2/Documentation/raw/master/acc/acc_datasheet_gomspace_nanopower-battery.pdf)
-* [NanoPower BP Series Datasheet](https://github.com/PW-Sat2/Documentation/raw/master/acc/acc_datasheet_gomspace_nanopower-bp-series.pdf)
-* [NanoPower BP4 Optionsheet](https://github.com/PW-Sat2/Documentation/raw/master/acc/acc_optionsheet_gomspace_nanopower-bp4.pdf)
-
-External ACC links:
-* [NanoPower BP4 Batery Pack page](http://gomspace.com/index.php?p=products-bp4)
-
-
 # ADCS subsystem
 PW-Sat2 project documentation of the subsystem:
 * [pwsat2_a_adcs_prr-en_2014-05.pdf](https://github.com/PW-Sat2/Documentation/raw/master/adcs/pwsat2_a_adcs_prr-en_2014-05.pdf) - PW-SAT2 documentation, Phase A of the project, Attitude Determination and Control System, Preliminary Requirements Review - english version, May 2014.
@@ -44,6 +33,16 @@ An antenna module is a part of communication subsystem of the satellite. Documen
 
 External Antenna links:
 * [ISIS Deployable Antenna System page](http://www.cubesatshop.com/index.php?page=shop.product_details&flypage=flypage.tpl&product_id=66&category_id=6&option=com_virtuemart&Itemid=70)
+
+# Battery Pack module
+The ACC module is a part of the EPS subsystem.
+GOMSpace Documentation:
+* [NanoPower Battery Datasheet](https://github.com/PW-Sat2/Documentation/raw/master/acc/acc_datasheet_gomspace_nanopower-battery.pdf)
+* [NanoPower BP Series Datasheet](https://github.com/PW-Sat2/Documentation/raw/master/acc/acc_datasheet_gomspace_nanopower-bp-series.pdf)
+* [NanoPower BP4 Optionsheet](https://github.com/PW-Sat2/Documentation/raw/master/acc/acc_optionsheet_gomspace_nanopower-bp4.pdf)
+
+External links:
+* [NanoPower BP4 Batery Pack page](http://gomspace.com/index.php?p=products-bp4)
 
 # CAM modules
 PW-Sat2 project documentation of the subsystem:
@@ -80,6 +79,9 @@ PW-Sat2 project documentation of the subsystem:
 EPS ICDs:
 * [EPS software ICD draft](https://github.com/PW-Sat2/PWSat2OBC/wiki/EPS-sICD-Draft) - First draft of EPS sICD. It is't finished yet.
 
+# Ground Station
+Please see the [GS](https://github.com/PW-Sat2/GS/wiki) wiki.
+
 # OBC subsystem
 PW-Sat2 project documentation of the subsystem:
 * [pwsat2_a_obc_prr-en_2014-05.pdf](https://github.com/PW-Sat2/Documentation/raw/master/obc/pwsat2_a_obc_prr-en_2014-05.pdf) - PW-SAT2 documentation, Phase A of the project, Electrical Power System, Preliminary Requirements Review - english version, May 2014.
@@ -98,6 +100,9 @@ External OBC links:
 
 Reports:
 * [ICs Identification on OBC from ESL](https://github.com/PW-Sat2/Documentation/raw/master/obc/obc_ics-identification.pdf)
+
+# OPERation
+Please see the [OPERation](https://github.com/PW-Sat2/OPERation/wiki) wiki.
 
 # Reference SunS
 SSBV reference SunS documentation:
