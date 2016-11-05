@@ -1,1 +1,0 @@
-Moved to [EPS](https://github.com/PW-Sat2/EPS/wiki/SoftwareICD) repository.
