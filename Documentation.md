@@ -126,3 +126,9 @@ Interface Control Documents for solar panels:
 
 Assembly drawings for solar panels:
 * [Assembly drawings for 1U and 2U solar panels](https://github.com/PW-Sat2/Documentation/raw/master/dt/solar-panels_assembly_2u-and-1u-solar-panels.pptx).
+
+Datasheets for solar panels:
+* [A105383-001 connector - datasheet](solar-panels_icd_connector_A105383-001_data.pdf).
+* [A105384-001 connector - data](solar-panels_icd_connector_A105384-001_data.pdf).
+* [A106267-001 connector - power](solar-panels_icd_connector_A106267-001_power.pdf).
+* [A106268-001 connector - power](solar-panels_icd_connector_A106268-001_power.pdf).
