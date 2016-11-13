@@ -20,6 +20,13 @@ ISIS ADCS Documentation:
 * [iMTQ Test Report](https://github.com/PW-Sat2/Documentation/raw/master/adcs/adcs_test-report_isis_imtq.pdf)
 * [iMTQ User Manual](https://github.com/PW-Sat2/Documentation/raw/master/adcs/adcs_user-manual_isis_imtq.pdf)
 
+Datasheets:
+* 1x [HMC5883L 3-Axis Digital Compass IC](https://github.com/PW-Sat2/Documentation/raw/master/adcs/HMC5883L.pdf)
+* 3x [ADXRS453 1-Axis MEMS Gyroscope](https://github.com/PW-Sat2/Documentation/raw/master/adcs/ADXRS453.pdf)
+
+... these sensors are connected through [ATMega324PV](http://www.atmel.com/Images/Atmel-9255-Automotive-Microcontrollers-ATmega164P-B-ATmega324P-B-ATmega644P-B_Datasheet.pdf) to OBC via I2C.
+
+
 External ADCS links:
 * [ISIS iMTQ page](http://www.cubesatshop.com/index.php?page=shop.product_details&flypage=flypage.tpl&product_id=102&category_id=7&option=com_virtuemart&Itemid=69)
 
