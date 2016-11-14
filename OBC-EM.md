@@ -3,13 +3,12 @@ This document is containing requirements for OBC EM board.
 # Usage
 * As substitute of OBC FM, which can be used in PC-104 stack
 * ...
+* ???
+* Profit!
 
 # Requirements
 * Same format and connector layout as on OBC FM board (PC-104, piggyback, UART dbg, ?)
 
-# Memories
-* 4 MB FLASH
-* 32 kB EEPROM
 
 # Design
 * Processor: EFM32GG280F1024
