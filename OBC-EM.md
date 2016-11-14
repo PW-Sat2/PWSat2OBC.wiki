@@ -6,5 +6,5 @@ This document is containing requirements for OBC EM board.
 
 
 # Design
-* Processor: EMF-?
+* Processor: EFM32GG880F1024
 
