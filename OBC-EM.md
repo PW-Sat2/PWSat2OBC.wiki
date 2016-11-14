@@ -14,9 +14,10 @@ This document is containing requirements for OBC EM board.
 * Processor: EFM32GG280F1024
 * 48 MHz crystal oscillator
 * TPS3824-33 hardware watchdog
-* 1 MB SDRAM - R1LV1616RSA-5SI
-* 4 MB FLASH - S29JL032J
-* 32 kB EEPROM - AT28BV256
+* EBI:
+	* 1 MB SDRAM - R1LV1616RSA-5SI
+	* 4 MB FLASH - S29JL032J
+	* 32 kB EEPROM - AT28BV256
 
 # FPGA mock
 * 3 GPIO as Errors[0:2] signals
@@ -28,3 +29,36 @@ This document is containing requirements for OBC EM board.
 * I2C buffers
 * opamp
 * 
+
+
+# Connectors with the same layout as on FM board
+* PC-104
+* Piggyback
+* UART dbg
+
+# Other connectors
+* JTAG debug (probably less than 20 pins)
+* watchdog select
+* I2C breakout
+
+# MCU peripherials as on FM
+* UART0 - PiggyBack header
+* UART1 - UART debug connector
+* I2C0 - PC104 bus (41, 43)
+* I2C1 - PC104 pld (21, 23)
+* EBI - multiplexed, 8-bit Data, 24-bit address mode
+* ADC pins TBD, on piggyback
+* ACMP0 (channel 2), ACMP1 (channel 0) - SRAM1, SRAM2 currents
+* GPIO:
+	* TBD for power SRAM1, active high
+	* TBD for power SRAM2, active high
+	* PC14 enable SRAM1, active low
+	* PC15 enable SRAM2, active low	
+	* PF9 - watchdog kick
+	* PE2, PE3 - FPGA control pins
+	* PB0, PB1, PB2 - FPGA error pins
+	
+
+
+# (yet) random notes
+* 10k pullups on I2C
