@@ -12,12 +12,13 @@ This document is containing requirements for OBC EM board.
 
 # Design
 * Processor: EFM32GG280F1024
-* 48 MHz crystal oscillator
+* 48 MHz + 32.768 kHz crystal oscillators
 * TPS3824-33 hardware watchdog
 * EBI:
 	* 1 MB SDRAM - R1LV1616RSA-5SI
 	* 4 MB FLASH - S29JL032J
 	* 32 kB EEPROM - AT28BV256
+* 2x LCL for [TBD] SDRAM latchup protection 
 
 # FPGA mock
 * 3 GPIO as Errors[0:2] signals
