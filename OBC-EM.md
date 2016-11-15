@@ -63,3 +63,4 @@ This document is containing requirements for OBC EM board.
 
 # (yet) random notes
 * 10k pullups on I2C
+* TBD x N25Q128A13ESE40x flash memories with chip selects connected to dmux
