@@ -86,5 +86,33 @@ This document is containing requirements for OBC EM board.
 * Pomiar prądu (latchup w pamięciach) na header, tak żeby można było symulować - 2 kanały
 
 
+# Złącza
+## PC-104
+* ważne miejsce
+* 2x I2C
+* 3.3V
 
+## UART
+* ważne miejsce
 
+## Piggyback
+* V_BAT
+* 3.3V
+* UART
+* SPI
+* 13xGPIO
+* Backup power domain
+
+## Debug Header
+* JTAG + SWO
+* 2xI2C
+* UART
+* ACMP0, ACMP1 (GPIO, pomiar prądu pamięci)
+* 9xGPIO (2x zasilanie pamięci, 2x enable pamięci, 2xFPGA controla, 2x FPGA errors)
+* 1x GPIO (Watchdog)
+* Linia resetu
+
+## Inne
+* Przycisk reset + może jeszcze jakieś
+* Diody LED
+* Przypięte do linii, które nie są używane
