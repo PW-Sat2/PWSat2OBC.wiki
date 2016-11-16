@@ -117,3 +117,7 @@ This document is containing requirements for OBC EM board.
 * Przycisk reset + może jeszcze jakieś
 * Diody LED
 * Przypięte do linii, które nie są używane
+
+
+# Schemat blokowy
+![block](img/OBC-EM.png)
