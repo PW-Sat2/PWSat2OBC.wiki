@@ -24,24 +24,6 @@ This document is containing requirements for OBC EM board.
 * GPIO on header
 
 
-# Other ICs  -> to check connections to proc
-* 2x LCL - probably connected only to FPGA
-* 2x current sensors
-* I2C buffers
-* opamp
-* 
-
-
-# Connectors with the same layout as on FM board
-* PC-104
-* Piggyback
-* UART dbg
-
-# Other connectors
-* JTAG debug (probably less than 20 pins)
-* watchdog select
-* I2C breakout
-
 # MCU peripherials as on FM
 * UART0 - PiggyBack header
 * UART1 - UART debug connector
