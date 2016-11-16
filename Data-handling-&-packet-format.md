@@ -13,6 +13,8 @@ PW-Sat2 frame was derived from CCSDS space packet protocol: [Link](https://publi
 
 Each file inside memory will be assigned unique APID (application ID), and within the file each 235-byte block will be assigned unique SEQ (Sequence counter). This leads to assumption that each 235-byte block in memory will be addressable and accessible from GS.
 
+APID and SEQ will be added to each frame transmitted via radiolink to make identification and merging possible on ground:
+
 <table>
   <tr>
     <td colspan="2" align="center">header</td>
@@ -40,4 +42,16 @@ Is is assumed that number of files will be less than 64 - so the number of 6 bit
 
 The length of SEQ is just filling remaining bytes. 10 bits would be to less for one file (245 kB limit), so the value of 18 bits was chosen.
 
-# Data
+# Data access
+With this kind of block numbering GS can access every block in OBC memory to be transmitted.
+
+Each block in memory will have its unique pair of (APID, SEQ) - so even in case of packet loss during transmission GS can ask OBC to re-send particular block.
+
+## Telecommand
+It is proposed to add following telecommands:
+
+### Send data
+* Parameters: first and last block to be send (block range)
+* Reponse: ACK + following blocks from memory.
+
+With this telecommand GS can automatically ask for particular block in case of packet loss (due to e.g. random noise).
