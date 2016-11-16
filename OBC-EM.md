@@ -4,7 +4,7 @@ This document is containing requirements for OBC EM board.
 * As substitute of OBC FM, which can be used in PC-104 stack
 * ...
 * ???
-* Profit!
+* (Non-)Profit!
 
 # Requirements
 * Same format and connector layout as on OBC FM board (PC-104, piggyback, UART dbg, ?)
@@ -96,6 +96,7 @@ This document is containing requirements for OBC EM board.
 * ważne miejsce
 
 ## Piggyback
+* ważne miejsce
 * V_BAT
 * 3.3V
 * UART
