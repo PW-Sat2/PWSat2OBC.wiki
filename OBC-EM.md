@@ -66,3 +66,25 @@ This document is containing requirements for OBC EM board.
 * TBD x N25Q128A13ESE40x flash memories with chip selects connected to dmux
    * Removable
    * Ability to disconnect chip selected and use memories from connected PLD board
+
+# Memory & FPGA
+* `BSP_EBI_SramXPowOn` -> włączenie zasilania pamięci (PD7, PD8), na pałę do LCLa
+* `BSP_EBI_SramXBufOn` -> włączenie bufora pamięci (PC14, PC15)
+* `BSP_EBI_SramXFPGAOff` -> kontrola FPGA 
+* EFM <-> FPGA - 8 linii danych, 24 linie adresu
+* FPGA rozszerza 8 bitów w 16 i zapisuje do obu pamięci
+* dostęp do zmiennej większej niż 8 bitów wymaga kilu cykli
+* Jakiś task musi chodzić cały czas i sprawdzać pamięć (domyślnie: cała pamięć na jeden raz) - tak zrobimy
+* ISR -> multiple errors -> reboot, bo zbyt niebezpiecznie jest kontynuować
+* Wyprowadzimy wszystkie piny związane z FPGA + sygnały sterujące z RAMu na jakiś header (najlepiej kątowy na skraju płytki + zasilanie w pobliżu)
+* Masa co kawałek
+* Jeden jednomegowy SRAM
+* Tak, żeby dało się wylutować FLASH z programem
+* Przed ostatecznym wyprodukowaniem chcemy zobaczyć projekt
+* LCLe do pamięci wyprowadzone na header, linie kontrolujące z OBC LCLa też na header, jak będziemy chcieli, żeby OBC kontrolował pamięć to wsadzimy zworkę
+* Bez buforów
+* Pomiar prądu (latchup w pamięciach) na header, tak żeby można było symulować - 2 kanały
+
+
+
+
