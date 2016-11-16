@@ -41,14 +41,6 @@ This document is containing requirements for OBC EM board.
 	* PE2, PE3 - FPGA control pins
 	* PB0, PB1, PB2 - FPGA error pins
 	
-
-
-# (yet) random notes
-* 10k pullups on I2C
-* TBD x N25Q128A13ESE40x flash memories with chip selects connected to dmux
-   * Removable
-   * Ability to disconnect chip selected and use memories from connected PLD board
-
 # Memory & FPGA
 * `BSP_EBI_SramXPowOn` -> włączenie zasilania pamięci (PD7, PD8), na pałę do LCLa
 * `BSP_EBI_SramXBufOn` -> włączenie bufora pamięci (PC14, PC15)
