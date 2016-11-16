@@ -35,7 +35,7 @@ APID and SEQ will be added to each frame transmitted via radiolink to make ident
 ## Data storage limit
 Each FLASH bank is 16 MB. At this stage is it sure that on PLD board there will be no more than 8 memory banks. This leads to value of 128 MB accessible memory from OBC. Therfore, there is a limit of 571139 blocks in memory, which is ~ 2^19.
 
-Communication window is thought to be about 6 minutes long. With data rate of about 9600 bit/s and overhead of ~10% (AX.25) is was calculated that amount of data which could be send within one window is ~380 kB.
+Communication window is thought to be about *TBD* minutes long. With data rate of about 9600 bit/s and overhead of ~10% (AX.25) is was calculated that amount of data which could be send within one window is ~380 kB.
 
 ## APID and SEQ bit-lengths
 Is is assumed that number of files will be less than 64 - so the number of 6 bits for APID was fixed.
