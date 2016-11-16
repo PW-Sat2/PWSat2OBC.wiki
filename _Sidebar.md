@@ -1,5 +1,6 @@
 # [Home](https://github.com/PW-Sat2/PWSat2OBC/wiki)
-* [Data Handling & Packet Format](https://github.com/PW-Sat2/PWSat2OBC/wiki/Data-handling-&-packet-format)
+* [[Data Handling & Packet Format]]
+* [[OBC EM Requirements|OBC-EM]]
 
 # [Definitions](https://github.com/PW-Sat2/PWSat2OBC/wiki/Definitions)
 # [Documentation](https://github.com/PW-Sat2/PWSat2OBC/wiki/Documentation)
