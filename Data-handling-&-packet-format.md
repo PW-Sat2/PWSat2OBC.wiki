@@ -55,3 +55,52 @@ It is proposed to add following telecommands:
 * Reponse: ACK + following blocks from memory.
 
 With this telecommand GS can automatically ask for particular block in case of packet loss (due to e.g. random noise).
+
+
+# File storage
+Inside files on FLASH memory data from measurement channels has to be stored.
+
+It was proposed to hold each values in each block as (key, value) pairs:
+
+<table>
+<tr>
+  <td>
+<table>
+<tr>
+  <td>id</td>
+  <td>value</td>
+</tr>
+</table>
+  </td>
+
+<td>
+<table>
+<tr>
+  <td>id</td>
+  <td>value</td>
+</tr>
+</table>
+</td>
+
+<td>
+<table>
+<tr>
+  <td>id</td>
+  <td>value</td>
+</tr>
+</table>
+</td>
+
+<td>...</td>
+
+</tr>
+</table>
+
+
+This will induce very large overhead, but it is considered as most reliable and easy to code solution.
+
+Each measurement channel ID will be unique number, meaning one telemetry channel in the whole satellite.
+
+Most probably ID will be two bytes long, because it is thought that there will be more that 255 channels.
+
+But, if many data channels could be merged into one ID (e.g. 3 gyro axis send with 1 byte ID and 3*n bytes value) changing to 8 bit ID could be concidered. 
