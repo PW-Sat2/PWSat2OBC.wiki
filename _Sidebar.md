@@ -2,9 +2,9 @@
 * [[Data Handling & Packet Format]]
 * [[OBC EM Requirements|OBC-EM]]
 
-# [Definitions](https://github.com/PW-Sat2/PWSat2OBC/wiki/Definitions)
 # [Documentation](https://github.com/PW-Sat2/PWSat2OBC/wiki/Documentation)
 * [[Documents to read about Frame Format]]
+* [[Definitions]]
 
 # How-to
 * [How to build](https://github.com/PW-Sat2/PWSat2OBC/blob/master/doc/HowToBuild.md)
