@@ -18,10 +18,10 @@ This document is containing requirements for OBC EM board.
 	* 1 MB SDRAM - R1LV1616RSA-5SI
 	* 4 MB FLASH - S29JL032J
 	* 32 kB EEPROM - AT28BV256
-* 2x LCL for [TBD] SDRAM latchup protection 
+* LCL for SDRAM latchup protection 
 
 # FPGA mock
-* 3 GPIO as Errors[0:2] signals
+* GPIO on header
 
 
 # Other ICs  -> to check connections to proc
