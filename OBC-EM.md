@@ -15,10 +15,10 @@ This document is containing requirements for OBC EM board.
 * 48 MHz + 32.768 kHz crystal oscillators
 * TPS3824-33 hardware watchdog
 * EBI:
-	* 1 MB SDRAM - R1LV1616RSA-5SI
+	* 1 MB SRAM - R1LV1616RSA-5SI
 	* 4 MB FLASH - S29JL032J
 	* 32 kB EEPROM - AT28BV256
-* LCL for SDRAM latchup protection 
+* LCL for SRAM latchup protection 
 
 # FPGA mock
 * GPIO on header
@@ -44,7 +44,7 @@ This document is containing requirements for OBC EM board.
 # Memory & FPGA
 * `BSP_EBI_SramXPowOn` -> włączenie zasilania pamięci (PD7, PD8), na pałę do LCLa
 * `BSP_EBI_SramXBufOn` -> włączenie bufora pamięci (PC14, PC15)
-* `BSP_EBI_SramXFPGAOff` -> kontrola FPGA 
+* `BSP_EBI_SramXFPGAOff` -> kontrola FPGA
 * EFM <-> FPGA - 8 linii danych, 24 linie adresu
 * FPGA rozszerza 8 bitów w 16 i zapisuje do obu pamięci
 * dostęp do zmiennej większej niż 8 bitów wymaga kilu cykli
