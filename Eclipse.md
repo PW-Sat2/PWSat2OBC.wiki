@@ -32,3 +32,5 @@ Unfortunately CMake is not able to generate proper `.cproject` file and C++ inde
 1. Check *CDT GCC Built-in Compiler Settings Cross ARM [Shared]* entry and check *Use global provider shared between projects*
 1. Move *CDT GCC Built-in Compiler Settings Cross ARM [Shared]* **above ***Contributed PathEntry Containers [Shared]* 
 1. Close project properties by clicking *OK*
+
+Solution based on StackOverflow answer: http://stackoverflow.com/a/24561615/995351
