@@ -37,7 +37,9 @@ Each FLASH bank is 16 MB. At this stage is it sure that on PLD board there will 
 
 ![Access Histogram](http://i.imgur.com/WJW9VMe.png)
 
-Communication window spectrum is depicted above. Assuming longest communication session to be ~4 minutes and data rate of about 9600 bit/s and overhead of ~10% (AX.25) is was calculated that amount of data which could be send within one window is TBD kB.
+Communication window histogram is depicted above (Location: Warsaw 130 m a.s.l, Minimum elevation angle for satellite visibility: 30°, Omni-directional antenna).
+
+Assuming longest communication session to be ~4 minutes and data rate of about 9600 bit/s and overhead of ~10% (AX.25) is was calculated that amount of data which could be send within one window is TBD kB.
 
 ## APID and SEQ bit-lengths
 Is is assumed that number of files will be less than 64 - so the number of 6 bits for APID was fixed.
