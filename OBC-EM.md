@@ -16,18 +16,17 @@ This document is containing requirements for OBC EM board.
 	* 1 MB SRAM - R1LV1616RSA-5SI
 	* 4 MB FLASH - S29JL032J
 	* 32 kB EEPROM - AT28BV256
-* LCL (FPF2701MX) for SRAM latchup protection 
+* LCL (FPF2701MX cały czas włączony) for SRAM latchup protection 
 
 # FPGA mock
 * GPIOs on debug header 
-
 
 # MCU peripherials as on FM
 * UART0 - PiggyBack header
 * UART1 - UART debug connector
 * I2C0 - PC104 bus (41, 43)
 * I2C1 - PC104 pld (21, 23)
-* EBI - multiplexed (SN74CBTLV16210), 8-bit Data, 24-bit address mode
+* EBI - multiplexed (SN74ALVCH162373), 8-bit Data, 24-bit address mode
 * ADC pins as on FM, on piggyback
 * ACMP0 (channel 2), ACMP1 (channel 0) - SRAM1, SRAM2 odczyty prądów SRAMów podawane z zewnętrznego generatora (żeby testować)
 * GPIO:
@@ -52,7 +51,7 @@ This document is containing requirements for OBC EM board.
 * Masa co kawałek
 * Jeden jednomegowy SRAM
 * Tak, żeby dało się wylutować FLASH z programem
-* Przed ostatecznym wyprodukowaniem chcemy zobaczyć projekt
+* Chcemy mieć ciągły dostęp do projektu. Przed ostatecznym wyprodukowaniem chcemy zobaczyć projekt.
 * LCLe do pamięci wyprowadzone na header, linie kontrolujące z OBC LCLa też na header, jak będziemy chcieli, żeby OBC kontrolował pamięć to wsadzimy zworkę
 * Bez buforów
 * Pomiar prądu (latchup w pamięciach) na header, tak żeby można było symulować - 2 kanały
