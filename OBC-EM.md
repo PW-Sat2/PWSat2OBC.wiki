@@ -2,12 +2,10 @@ This document is containing requirements for OBC EM board.
 
 # Usage
 * As substitute of OBC FM, which can be used in PC-104 stack
-* ...
-* ???
 * (Non-)Profit!
 
 # Requirements
-* Same format and connector layout as on OBC FM board (PC-104, piggyback, UART dbg, ?)
+* Same format and connector layout as on OBC FM board (PC-104, piggyback, UART dbg, ?) + dodatkowe złącze do debugowania i mockowania FPGA.
 
 
 # Design
@@ -18,10 +16,10 @@ This document is containing requirements for OBC EM board.
 	* 1 MB SRAM - R1LV1616RSA-5SI
 	* 4 MB FLASH - S29JL032J
 	* 32 kB EEPROM - AT28BV256
-* LCL for SRAM latchup protection 
+* LCL (FPF2701MX) for SRAM latchup protection 
 
 # FPGA mock
-* GPIO on header
+* GPIOs on debug header 
 
 
 # MCU peripherials as on FM
@@ -29,9 +27,9 @@ This document is containing requirements for OBC EM board.
 * UART1 - UART debug connector
 * I2C0 - PC104 bus (41, 43)
 * I2C1 - PC104 pld (21, 23)
-* EBI - multiplexed, 8-bit Data, 24-bit address mode
-* ADC pins TBD, on piggyback
-* ACMP0 (channel 2), ACMP1 (channel 0) - SRAM1, SRAM2 currents
+* EBI - multiplexed (SN74CBTLV16210), 8-bit Data, 24-bit address mode
+* ADC pins as on FM, on piggyback
+* ACMP0 (channel 2), ACMP1 (channel 0) - SRAM1, SRAM2 odczyty prądów SRAMów podawane z zewnętrznego generatora (żeby testować)
 * GPIO:
 	* TBD for power SRAM1, active high
 	* TBD for power SRAM2, active high
@@ -82,15 +80,15 @@ This document is containing requirements for OBC EM board.
 * JTAG + SWO
 * 2xI2C
 * UART
-* ACMP0, ACMP1 (GPIO, pomiar prądu pamięci)
-* 9xGPIO (2x zasilanie pamięci, 2x enable pamięci, 2xFPGA controla, 2x FPGA errors)
+* ACMP0, ACMP1 (Pomiary prądów pamięci są podawane z zewnątrz, z generatora)
+* Mock dla FPGA: GPIOs (2x włącz/wyłącz LCLe do pamięci; 2x enable do pamięci; 2xFPGA controla; 3x FPGA errors; CS, WE#, OE# for SRAM)
 * 1x GPIO (Watchdog)
 * Linia resetu
 
+
 ## Inne
-* Przycisk reset + może jeszcze jakieś
-* Diody LED
-* Przypięte do linii, które nie są używane
+* Przycisk reset.
+* Diody LED przypięte do linii, które nie są używane - 5-10 sztuk.
 
 
 # Schemat blokowy
