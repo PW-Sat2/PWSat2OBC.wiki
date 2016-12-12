@@ -45,7 +45,7 @@ Disable all sat payload, ensure correct SURVIVE state.
 
 Same as \#e
 
-* \#X - multiple successive fails results in Power Cycle (reboot)
+* \#X - multiple successive fails
 
 Power cycles, hopefully it will help
 
