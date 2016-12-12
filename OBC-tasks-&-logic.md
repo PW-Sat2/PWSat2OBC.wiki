@@ -61,7 +61,7 @@ Power cycles, hopefully it will help
 
 
 # OBC FDIR for EPS
-* If 
+* If any EPS controller doesn't respond on any command, after [TBD] minutes OBC sends to a working controller a commands sequence: emergency sail deployment. [TBC]
 
 # OBC FDIR for BUS subsystems
 Following procedure will be applied for every critical (BUS) subsystem except EPS - COMM, ANT, ADCS
