@@ -55,7 +55,7 @@ Each block in memory will have its unique pair of (APID, SEQ) - so even in case 
 It is proposed to add following telecommands:
 
 ### Send data
-* Parameters: first and last block to be send (block range)
+* Parameters: APID + first and last block to be send (block range)
 * Reponse: ACK + following blocks from memory.
 
 With this telecommand GS can automatically ask for particular block in case of packet loss (due to e.g. random noise).
