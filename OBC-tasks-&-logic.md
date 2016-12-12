@@ -60,8 +60,11 @@ Power cycles, hopefully it will help
 * Listen for OPER commands
 
 
+# OBC FDIR for EPS
+* If 
+
 # OBC FDIR for BUS subsystems
-Following procedure will be applied for every critical (BUS) subsystem - EPS, COMM, ANT, ADCS
+Following procedure will be applied for every critical (BUS) subsystem except EPS - COMM, ANT, ADCS
 * Every BUS subsystem will have associated error counter ErrCnt[device]
 * In case of any fail of particular device ErrCnt[device] will be incremented by ErrInc[device]
 * In case of correct communication ErrCnt[device] will be <- 0
