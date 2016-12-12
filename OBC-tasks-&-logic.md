@@ -1,9 +1,9 @@
 # OBC functionality from system PoV
 From highest to lowest priority:
 * Survive
-* (sail deployment) <- not sure if needed, EPS can do non-experiment deployment
 * HouseKeeping gathering and sending
-* Experiment running
+* Emergency sail deployment after 40 days
+* Experiments
 
 # OBC assumtions
 * Only one experiment can run at any given time
@@ -61,9 +61,11 @@ Power cycles, hopefully it will help
 
 
 # OBC FDIR for BUS subsystems
+Following procedure will be applied for every critical (BUS) subsystem - EPS, COMM, ANT, ADCS
 * Every BUS subsystem will have associated error counter ErrCnt[device]
 * In case of any fail of particular device ErrCnt[device] will be incremented by ErrInc[device]
 * In case of correct communication ErrCnt[device] will be <- 0
 * When ErrCnt[device] >= ErrFailed[device] power cycle is performed
-* Both ErrInc[device] and ErrFailed[device] can be set by OPER via TC
+* Both ErrInc[device] and ErrFailed[device] can be set (and stored on OBC) by OPER via TC (e.g. ErrInc[] = 0, which means that device has failed)
 
+It is assumed that in case of multiple successive errors EPS will automatically deploy Sail - TBD.
