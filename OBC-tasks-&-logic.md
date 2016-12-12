@@ -60,3 +60,10 @@ Power cycles, hopefully it will help
 * Listen for OPER commands
 
 
+# OBC FDIR for BUS subsystems
+* Every BUS subsystem will have associated error counter ErrCnt[device]
+* In case of any fail of particular device ErrCnt[device] will be incremented by ErrInc[device]
+* In case of correct communication ErrCnt[device] will be <- 0
+* When ErrCnt[device] >= ErrFailed[device] power cycle is performed
+* Both ErrInc[device] and ErrFailed[device] can be set by OPER via TC
+
