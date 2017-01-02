@@ -9,28 +9,7 @@ Each file is data from experiment or HK data (e.g. SunS experiment).
 Maximum allowed payload to be send via AX.25 frame is 235 bytes, therefore is is necessary to provide mechanism to split experiment data into frames, which can be send to GS, as well as later discarded/retransmitted.
 
 ## Frame format
-PW-Sat2 frame was derived from CCSDS space packet protocol: [Link](https://public.ccsds.org/Pubs/133x0b1c2.pdf).
-
-Each file inside memory will be assigned unique APID (application ID), and within the file each 235-byte block will be assigned unique SEQ (Sequence counter). This leads to assumption that each 235-byte block in memory will be addressable and accessible from GS.
-
-APID and SEQ will be added to each frame transmitted via radiolink to make identification and merging possible on ground:
-
-<table>
-  <tr>
-    <td colspan="2" align="center">header</td>
-    <td align="center">data</td>
-  </tr>
-  <tr>
-    <td align="center">APID</td>
-    <td align="center">SEQ</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td align="center"><i>6 bits</i></td>
-    <td align="center"><i>18 bits</i></td>
-    <td align="center"><i>1856 bits</i></td>
-  </tr>
-</table>
+Frame formats are described [[here|Frames format]]
 
 ## Data storage limit
 Each FLASH bank is 16 MB. At this stage is it sure that on PLD board there will be no more than 8 memory banks. This leads to value of 128 MB accessible memory from OBC. Therfore, there is a limit of 571139 blocks in memory, which is ~ 2^19.
