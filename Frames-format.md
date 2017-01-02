@@ -26,7 +26,7 @@ APID and SEQ will be added to each frame transmitted via radiolink to make ident
 
 |Security code | APID | Payload|
 |----------------|--------|----------|
-|32 bits | 18 bits (*TBC*) | 1550 bits|
+|32 bits | 8 bits (*TBC*) | 1560 bits|
 
 * Security code acts as authentication token that allows OBC to discard frames unauthorized ground station. That will be embedded into code and kept in secret. 
 * APID identifies type of telecommand being sent.
