@@ -30,8 +30,8 @@ This document is containing requirements for OBC EM board.
 * ADC pins as on FM, on piggyback
 * ACMP0 (channel 2), ACMP1 (channel 0) - SRAM1, SRAM2 odczyty prądów SRAMów podawane z zewnętrznego generatora (żeby testować)
 * GPIO:
-	* TBD for power SRAM1, active high
-	* TBD for power SRAM2, active high
+	* PD7 for power SRAM1, active high
+	* PD8 for power SRAM2, active high
 	* PC14 enable SRAM1, active low
 	* PC15 enable SRAM2, active low	
 	* PF9 - watchdog kick
