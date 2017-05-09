@@ -1,5 +1,5 @@
 ## Introduction
-This wiki contains specification of software dedicated to control cube satellite PWSat2. PWSat2 is design by group of students from Warsaw University of Technology (Politechnika Warszawska - www.pw.edu.pl). Students are members of Student Space Association (www.ska.pw.edu.pl, www.pw-sat.pl). Software that controls On-Board Computer (OBC) is developed in cooperation with Future Processing (FP).
+This wiki contains specification of software dedicated to control cube satellite PWSat2. PWSat2 is design by group of students from Warsaw University of Technology (Politechnika Warszawska - www.pw.edu.pl). Students are members of Student Space Association (www.ska.pw.edu.pl, www.pw-sat.pl). Software that controls On-Board Computer (OBC) is developed in cooperation with Future Processing (FP - www.future-processing.com).
 ### Aim of the project
 The aim of project is to acquire skills and knowledge useful in the aerospace industry.
 ### Scope of the document
